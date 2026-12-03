@@ -1,0 +1,57 @@
+**Understand how distributed systems agree, what their guarantees mean, and where those guarantees stop.**
+
+Welcome to the onConsensus learning wiki. It brings together explanations, worked examples, protocol comparisons, research papers, and practical study exercises. You can start without a distributed-systems background and follow the links into the original literature.
+
+**Start here:** [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths) · [Consensus fundamentals](https://github.com/onConsensus/website/wiki/Consensus-Fundamentals) · [Glossary](https://github.com/onConsensus/website/wiki/Glossary)
+
+## Choose your route
+
+| Your goal | Start with | What you should be able to explain afterward |
+| --- | --- | --- |
+| Understand the basic problem | [Consensus fundamentals](https://github.com/onConsensus/website/wiki/Consensus-Fundamentals) | Why copying messages is insufficient when machines fail or disagree |
+| Build reliable services | [Raft](https://github.com/onConsensus/website/wiki/Raft), then [Paxos](https://github.com/onConsensus/website/wiki/Paxos) | How an ordered log survives leader changes |
+| Understand blockchains | [Proof of work](https://github.com/onConsensus/website/wiki/Proof-of-Work), then [Proof of stake and finality](https://github.com/onConsensus/website/wiki/Proof-of-Stake-and-Finality) | How participation, fork choice, and settlement fit together |
+| Compare technical claims | [Fault models and quorums](https://github.com/onConsensus/website/wiki/Fault-Models-and-Quorums), then [Protocol comparison](https://github.com/onConsensus/website/wiki/Protocol-Comparison) | Which assumptions make a claimed guarantee possible |
+| Read and evaluate research | [Research library](https://github.com/onConsensus/website/wiki/Research-Library) and [Experiments and evaluation](https://github.com/onConsensus/website/wiki/Experiments-and-Evaluation) | How to connect a theorem or benchmark to the evidence it requires |
+| Write or improve onConsensus | [Contributing](https://github.com/onConsensus/website/wiki/Contributing) and [Website development](https://github.com/onConsensus/website/wiki/Website-Development) | Where content belongs and how changes are reviewed and built |
+
+## Explore the knowledge base
+
+### Foundations
+
+- [Consensus fundamentals](https://github.com/onConsensus/website/wiki/Consensus-Fundamentals): agreement, validity, safety, liveness, and replicated state machines.
+- [Fault models and quorums](https://github.com/onConsensus/website/wiki/Fault-Models-and-Quorums): crashes, Byzantine behavior, timing assumptions, and quorum intersection.
+- [Glossary](https://github.com/onConsensus/website/wiki/Glossary): concise definitions with links to deeper explanations.
+
+### Algorithms and protocol families
+
+- [Paxos](https://github.com/onConsensus/website/wiki/Paxos)
+- [Raft](https://github.com/onConsensus/website/wiki/Raft)
+- [Byzantine consensus](https://github.com/onConsensus/website/wiki/Byzantine-Consensus): PBFT, Tendermint, and HotStuff.
+- [Proof of work](https://github.com/onConsensus/website/wiki/Proof-of-Work)
+- [Proof of stake and finality](https://github.com/onConsensus/website/wiki/Proof-of-Stake-and-Finality)
+- [Protocol comparison](https://github.com/onConsensus/website/wiki/Protocol-Comparison)
+
+### The surrounding system
+
+- [Cryptography and zero knowledge](https://github.com/onConsensus/website/wiki/Cryptography-and-Zero-Knowledge): what hashes, signatures, commitments, and proofs establish.
+- [Data availability and rollups](https://github.com/onConsensus/website/wiki/Data-Availability-and-Rollups): obtaining data, verifying execution, and understanding settlement dependencies.
+- [Governance and upgrades](https://github.com/onConsensus/website/wiki/Governance-and-Upgrades): changing rules and membership without confusing social decisions with protocol guarantees.
+
+### Study, research, and contribution
+
+- [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths)
+- [Research library](https://github.com/onConsensus/website/wiki/Research-Library)
+- [Experiments and evaluation](https://github.com/onConsensus/website/wiki/Experiments-and-Evaluation)
+- [Contributing](https://github.com/onConsensus/website/wiki/Contributing)
+- [Website development](https://github.com/onConsensus/website/wiki/Website-Development)
+
+## Read the publication
+
+The wiki complements [onconsensus.com](https://onconsensus.com/), an editorial publication covering distributed technologies, governance, research, development, cryptography, and culture. Visit its [articles](https://onconsensus.com/feed/), [annotated papers](https://onconsensus.com/papers/), and [editorial standards](https://onconsensus.com/standards/). The publication's scope and workflows are described in the [repository README](https://github.com/onConsensus/website/blob/118a7d00fbfd9378490b2712b922735c64b1c712/README.md).
+
+## How to use these pages
+
+Read the assumptions before comparing protocols. Follow citations when a guarantee matters. Treat worked examples as teaching examples and proposed experiments as plans, unless a page supplies an actual result and its reproducible artifacts.
+
+This initial wiki edition was prepared with AI assistance at the project owner's request on **3 December 2026**. It is educational documentation without a named human article byline; human editorial sign-off is not asserted. Corrections and improvements are welcome through [repository issues](https://github.com/onConsensus/website/issues). See [Contributing](https://github.com/onConsensus/website/wiki/Contributing) for the distinction between wiki updates and publication articles.
