@@ -1,0 +1,67 @@
+A consensus protocol can make machines agree under existing rules. It does not determine which rules a community ought to adopt. Governance addresses proposals, authority, disagreement, and adoption; implementation work must then preserve safety while the change takes effect.
+
+**Prerequisites:** [Fault models and quorums](https://github.com/onConsensus/website/wiki/Fault-Models-and-Quorums). **Learning goals:** distinguish social agreement from protocol agreement, reason about changing membership, and evaluate upgrade authority.
+
+## Three kinds of change
+
+| Change | Main question | Evidence to inspect |
+| --- | --- | --- |
+| Protocol-rule change | Which behavior should nodes accept? | Specification, compatibility analysis, activation rules, and implementation tests. |
+| Membership change | Which participants count toward a decision? | Configuration-transition rules, quorum intersection, and state transfer. |
+| Application-contract upgrade | Who may replace the logic controlling application state? | Upgrade roles, contract code, timelocks, and emergency powers. |
+
+This classification is a reading tool. A single upgrade can involve all three. A vote approving a change does not itself demonstrate that its implementation preserves the original invariants.
+
+## Proposals are records, not automatic network commands
+
+Ethereum's EIP process asks authors to document a proposal's specification and rationale and to build support while recording dissent. Ethereum's protocol governance is described as an offchain process involving multiple stakeholder groups; a token vote in an application should not be mistaken for that process. [EIP-1](https://eips.ethereum.org/EIPS/eip-1); [Ethereum governance](https://ethereum.org/governance/).
+
+Bitcoin's BIP process similarly structures proposals and their progression. BIP-3, assigned in 2025, replaced BIP-2 and distinguishes publication status from evidence of adoption. A proposal appearing in a repository does not make every node execute it. When citing a governance process, record the document version or retrieval date because the process itself can change. [BIP-3: Updated BIP Process](https://github.com/bitcoin/bips/blob/master/bip-0003.md).
+
+For any proposal, ask who can propose, review, implement, activate, veto, and opt out. These may be different groups. Then distinguish objections about technical safety from objections about policy or distribution of power; the evidence needed to resolve them differs.
+
+## Worked example: membership changes can destroy intersection
+
+Suppose a crash-fault-tolerant service changes from voters `{A, B, C}` to `{C, D, E}`. Each configuration independently uses a majority of two. The old majority `{A, B}` and new majority `{D, E}` are disjoint, even though the full configurations share C. Simply telling some nodes to use the new list could allow incompatible decisions.
+
+Raft's joint-consensus approach uses a transition requiring separate majorities of the old and new configurations. The transition is recorded through the protocol; it is not merely a configuration-file edit. [Ongaro's dissertation, §4.3](https://web.stanford.edu/~ouster/cgi-bin/papers/OngaroPhD.pdf).
+
+In the example, `{B, C, D}` satisfies both majorities: B and C belong to the old set; C and D belong to the new. `{A, B, C}` is a majority of the five-node union but does **not** satisfy the new-set majority. This demonstrates why “a majority somewhere” is an insufficient specification.
+
+Production implementations may use different, constrained reconfiguration procedures. For example, etcd documents sequential membership changes and learners that catch up before promotion. Follow the documented procedure for the implementation and version being operated; a textbook mechanism is not a substitute for its API rules. [etcd v3.5 runtime reconfiguration](https://etcd.io/docs/v3.5/op-guide/runtime-configuration/).
+
+## Contract upgrades create a separate authority boundary
+
+An upgradeable proxy can preserve its public address while delegating to a new implementation. The unchanged address therefore does not imply unchanged behavior. Storage compatibility, initialization, and access control remain part of correctness. [OpenZeppelin's upgrade guide](https://docs.openzeppelin.com/contracts/5.x/learn/upgrading-smart-contracts).
+
+A timelock delays execution of authorized changes. It can give participants time to examine a proposal, but it cannot make a harmful proposal safe, and it only provides an effective exit opportunity if exits actually work during the delay. Proposer, executor, canceller, and administrator permissions need separate inspection. [OpenZeppelin governance documentation](https://docs.openzeppelin.com/contracts/5.x/governance).
+
+For a hypothetical two-day delay, ask whether withdrawals take longer than two days, whether an emergency role can bypass the delay, and whether a second administrator can replace the timelock. Those answers determine what protection the delay supplies; its headline duration alone is inadequate.
+
+## An upgrade review worksheet
+
+For an onConsensus case study, record:
+
+- **Invariants:** what must remain true before, during, and after activation?
+- **Mixed versions:** which old/new combinations can communicate safely?
+- **State migration:** how are logs, balances, identifiers, and snapshots transformed?
+- **Authority:** which exact roles and thresholds approve and execute the change?
+- **Failure plan:** what happens if activation stalls or incompatible state is already committed?
+- **Evidence:** specification revision, implementation commit, tests, simulation traces, and unresolved objections.
+
+Treat this as a proposed editorial worksheet, not a claim that onConsensus operates a blockchain or has adopted a particular governance constitution. “Rollback” also needs definition: reverting software and reversing finalized application effects are different operations.
+
+## Check your understanding
+
+- **Does sharing one member make old and new quorums intersect?** No; the example supplies disjoint majorities.
+- **Does consensus prove a governance decision was fair?** No. Agreement and fairness require different definitions and evidence.
+- **Does a timelock eliminate upgrade trust?** No. Its value depends on permissions, bypasses, and usable exit paths.
+
+## Primary sources
+
+- [EIP-1](https://eips.ethereum.org/EIPS/eip-1) and [BIP-3](https://github.com/bitcoin/bips/blob/master/bip-0003.md): living proposal processes; checked 3 December 2026.
+- Ongaro: [Consensus: Bridging Theory and Practice](https://web.stanford.edu/~ouster/cgi-bin/papers/OngaroPhD.pdf), 2014, §4.3.
+- etcd: [runtime reconfiguration](https://etcd.io/docs/v3.5/op-guide/runtime-configuration/), v3.5 documentation.
+- OpenZeppelin: [governance](https://docs.openzeppelin.com/contracts/5.x/governance) and [upgrades](https://docs.openzeppelin.com/contracts/5.x/learn/upgrading-smart-contracts), Contracts 5.x documentation.
+
+**Continue:** [Experiments and evaluation](https://github.com/onConsensus/website/wiki/Experiments-and-Evaluation) · [Contributing](https://github.com/onConsensus/website/wiki/Contributing) · [Research library](https://github.com/onConsensus/website/wiki/Research-Library).
