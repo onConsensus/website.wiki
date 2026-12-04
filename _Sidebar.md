@@ -12,6 +12,14 @@
 - [Transaction commit and consensus](https://github.com/onConsensus/website/wiki/Transaction-Commit-and-Consensus)
 - [Time, clocks, and failure detectors](https://github.com/onConsensus/website/wiki/Time-Clocks-and-Failure-Detectors)
 
+### Replication and coordination
+
+- [CRDTs and coordination avoidance](https://github.com/onConsensus/website/wiki/CRDTs-and-Coordination-Avoidance)
+- [Consistent hashing and replication](https://github.com/onConsensus/website/wiki/Consistent-Hashing-and-Replication)
+- [Distributed snapshots and consistent cuts](https://github.com/onConsensus/website/wiki/Distributed-Snapshots-and-Consistent-Cuts)
+- [Leases and fencing tokens](https://github.com/onConsensus/website/wiki/Leases-and-Fencing-Tokens)
+- [Atomic broadcast and group communication](https://github.com/onConsensus/website/wiki/Atomic-Broadcast-and-Group-Communication)
+
 ### Protocols
 
 - [Paxos](https://github.com/onConsensus/website/wiki/Paxos)
@@ -22,6 +30,9 @@
 - [DAG-based consensus](https://github.com/onConsensus/website/wiki/DAG-Based-Consensus)
 - [Proof of work](https://github.com/onConsensus/website/wiki/Proof-of-Work)
 - [Proof of stake and finality](https://github.com/onConsensus/website/wiki/Proof-of-Stake-and-Finality)
+- [Leaderless consensus and EPaxos](https://github.com/onConsensus/website/wiki/Leaderless-Consensus-and-EPaxos)
+- [Federated Byzantine agreement](https://github.com/onConsensus/website/wiki/Federated-Byzantine-Agreement)
+- [Verifiable randomness and leader selection](https://github.com/onConsensus/website/wiki/Verifiable-Randomness-and-Leader-Selection)
 - [Protocol comparison](https://github.com/onConsensus/website/wiki/Protocol-Comparison)
 
 ### Engineering and security
