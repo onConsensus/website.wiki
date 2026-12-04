@@ -4,6 +4,12 @@ Welcome to the onConsensus learning wiki. It brings together explanations, worke
 
 **Start here:** [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths) · [Consensus fundamentals](https://github.com/onConsensus/website/wiki/Consensus-Fundamentals) · [Glossary](https://github.com/onConsensus/website/wiki/Glossary)
 
+## New in the expanded edition
+
+The wiki now contains **30 learning and project pages**. The expansion adds consistency and CAP, transaction commit, logical clocks and failure detectors, Viewstamped Replication and Zab, Tendermint and CometBFT, DAG-based consensus, production replication, security, and formal verification.
+
+For applied study, start with the four [system case studies](https://github.com/onConsensus/website/wiki/Consensus-Case-Studies), work through the nine [exercises and solutions](https://github.com/onConsensus/website/wiki/Exercises-and-Solutions), or complete the [protocol design worksheet](https://github.com/onConsensus/website/wiki/Protocol-Design-Worksheet).
+
 ## Choose your route
 
 | Your goal | Start with | What you should be able to explain afterward |
@@ -13,6 +19,8 @@ Welcome to the onConsensus learning wiki. It brings together explanations, worke
 | Understand blockchains | [Proof of work](https://github.com/onConsensus/website/wiki/Proof-of-Work), then [Proof of stake and finality](https://github.com/onConsensus/website/wiki/Proof-of-Stake-and-Finality) | How participation, fork choice, and settlement fit together |
 | Compare technical claims | [Fault models and quorums](https://github.com/onConsensus/website/wiki/Fault-Models-and-Quorums), then [Protocol comparison](https://github.com/onConsensus/website/wiki/Protocol-Comparison) | Which assumptions make a claimed guarantee possible |
 | Read and evaluate research | [Research library](https://github.com/onConsensus/website/wiki/Research-Library) and [Experiments and evaluation](https://github.com/onConsensus/website/wiki/Experiments-and-Evaluation) | How to connect a theorem or benchmark to the evidence it requires |
+| Review a production design | [State-machine replication in practice](https://github.com/onConsensus/website/wiki/State-Machine-Replication-in-Practice) and [Protocol design worksheet](https://github.com/onConsensus/website/wiki/Protocol-Design-Worksheet) | Which guarantees the API, durable state, and external receivers must establish |
+| Analyze security and correctness | [Consensus security and threat models](https://github.com/onConsensus/website/wiki/Consensus-Security-and-Threat-Models) and [Formal verification and model checking](https://github.com/onConsensus/website/wiki/Formal-Verification-and-Model-Checking) | What an adversary or counterexample can invalidate, and what evidence supports the remaining claim |
 | Write or improve onConsensus | [Contributing](https://github.com/onConsensus/website/wiki/Contributing) and [Website development](https://github.com/onConsensus/website/wiki/Website-Development) | Where content belongs and how changes are reviewed and built |
 
 ## Explore the knowledge base
@@ -21,19 +29,28 @@ Welcome to the onConsensus learning wiki. It brings together explanations, worke
 
 - [Consensus fundamentals](https://github.com/onConsensus/website/wiki/Consensus-Fundamentals): agreement, validity, safety, liveness, and replicated state machines.
 - [Fault models and quorums](https://github.com/onConsensus/website/wiki/Fault-Models-and-Quorums): crashes, Byzantine behavior, timing assumptions, and quorum intersection.
+- [Consistency and CAP](https://github.com/onConsensus/website/wiki/Consistency-and-CAP): operation histories, transaction isolation, and partition tradeoffs.
+- [Transaction commit and consensus](https://github.com/onConsensus/website/wiki/Transaction-Commit-and-Consensus): atomic commit, prepared participants, and replicated decision records.
+- [Time, clocks, and failure detectors](https://github.com/onConsensus/website/wiki/Time-Clocks-and-Failure-Detectors): causality, clock uncertainty, and suspicion versus proof.
 - [Glossary](https://github.com/onConsensus/website/wiki/Glossary): concise definitions with links to deeper explanations.
 
 ### Algorithms and protocol families
 
 - [Paxos](https://github.com/onConsensus/website/wiki/Paxos)
 - [Raft](https://github.com/onConsensus/website/wiki/Raft)
+- [Viewstamped Replication and Zab](https://github.com/onConsensus/website/wiki/Viewstamped-Replication-and-Zab)
 - [Byzantine consensus](https://github.com/onConsensus/website/wiki/Byzantine-Consensus): PBFT, Tendermint, and HotStuff.
+- [Tendermint and CometBFT](https://github.com/onConsensus/website/wiki/Tendermint-and-CometBFT): weighted voting, locks, rounds, and application boundaries.
+- [DAG-based consensus](https://github.com/onConsensus/website/wiki/DAG-Based-Consensus): dissemination, availability certificates, and ordering rules.
 - [Proof of work](https://github.com/onConsensus/website/wiki/Proof-of-Work)
 - [Proof of stake and finality](https://github.com/onConsensus/website/wiki/Proof-of-Stake-and-Finality)
 - [Protocol comparison](https://github.com/onConsensus/website/wiki/Protocol-Comparison)
 
 ### The surrounding system
 
+- [State-machine replication in practice](https://github.com/onConsensus/website/wiki/State-Machine-Replication-in-Practice): persistence, read paths, retries, snapshots, and recovery.
+- [Consensus security and threat models](https://github.com/onConsensus/website/wiki/Consensus-Security-and-Threat-Models): adversary powers, keys, networking, and operational assumptions.
+- [Formal verification and model checking](https://github.com/onConsensus/website/wiki/Formal-Verification-and-Model-Checking): specifications, invariants, counterexamples, and proof scope.
 - [Cryptography and zero knowledge](https://github.com/onConsensus/website/wiki/Cryptography-and-Zero-Knowledge): what hashes, signatures, commitments, and proofs establish.
 - [Data availability and rollups](https://github.com/onConsensus/website/wiki/Data-Availability-and-Rollups): obtaining data, verifying execution, and understanding settlement dependencies.
 - [Governance and upgrades](https://github.com/onConsensus/website/wiki/Governance-and-Upgrades): changing rules and membership without confusing social decisions with protocol guarantees.
@@ -43,6 +60,9 @@ Welcome to the onConsensus learning wiki. It brings together explanations, worke
 - [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths)
 - [Research library](https://github.com/onConsensus/website/wiki/Research-Library)
 - [Experiments and evaluation](https://github.com/onConsensus/website/wiki/Experiments-and-Evaluation)
+- [Consensus case studies](https://github.com/onConsensus/website/wiki/Consensus-Case-Studies): etcd, ZooKeeper, Spanner, and FoundationDB.
+- [Exercises and solutions](https://github.com/onConsensus/website/wiki/Exercises-and-Solutions)
+- [Protocol design worksheet](https://github.com/onConsensus/website/wiki/Protocol-Design-Worksheet)
 - [Contributing](https://github.com/onConsensus/website/wiki/Contributing)
 - [Website development](https://github.com/onConsensus/website/wiki/Website-Development)
 
@@ -54,4 +74,4 @@ The wiki complements [onconsensus.com](https://onconsensus.com/), an editorial p
 
 Read the assumptions before comparing protocols. Follow citations when a guarantee matters. Treat worked examples as teaching examples and proposed experiments as plans, unless a page supplies an actual result and its reproducible artifacts.
 
-This initial wiki edition was prepared with AI assistance at the project owner's request on **3 December 2026**. It is educational documentation without a named human article byline; human editorial sign-off is not asserted. Corrections and improvements are welcome through [repository issues](https://github.com/onConsensus/website/issues). See [Contributing](https://github.com/onConsensus/website/wiki/Contributing) for the distinction between wiki updates and publication articles.
+This wiki was created with AI assistance at the project owner's request on **3 December 2026** and expanded on **4 December 2026**. It is educational documentation without a named human article byline; human editorial sign-off is not asserted. Corrections and improvements are welcome through [repository issues](https://github.com/onConsensus/website/issues). See [Contributing](https://github.com/onConsensus/website/wiki/Contributing) for the distinction between wiki updates and publication articles.
