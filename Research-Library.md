@@ -1,4 +1,4 @@
-This is an annotated library of **58 primary sources**: original papers, protocol specifications, standards, and first-party engineering accounts. Read it alongside the wiki explanations, then return to the original model before making a technical claim. Entries 27–58 accompany the expanded guides, case studies, and exercises.
+This is an annotated library of **76 primary sources** including original papers, protocol specifications, standards, and first-party engineering accounts. Read it alongside the wiki explanations, then return to the original model before making a technical claim. Entries 27–58 accompany the guides, case studies, and exercises. Entries 59–76 cover coordination, recovery, message ordering, and validator participation.
 
 **Suggested order:** [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths). A paper's publication year, an implementation's version, and a living document's retrieval date answer different questions. Living documents below were checked on **3 December 2026**.
 
@@ -113,6 +113,34 @@ Read these alongside [Consensus case studies](https://github.com/onConsensus/web
 | **56. [etcd API guarantees](https://etcd.io/docs/v3.6/learning/api_guarantees/)** — etcd project; version 3.6. | KV, read, and watch contracts. | Know linearizability. Check the selected operation and mode. |
 | **57. [ZooKeeper: Wait-free coordination for Internet-scale systems](https://www.usenix.org/legacy/event/atc10/tech/full_papers/Hunt.pdf)** — Patrick Hunt, Mahadev Konar, Flavio Junqueira, Benjamin Reed, 2010. | A coordination API built over ordered updates. | Know Zab. Local reads and client ordering need separate attention. |
 | **58. [FoundationDB: A Distributed Unbundled Transactional Key Value Store](https://www.foundationdb.org/files/fdb-paper.pdf)** — Jingyu Zhou and coauthors, SIGMOD 2021. | Transaction roles, recovery, and deterministic simulation. | Know transactions. Follow each subsystem's replication contract separately. |
+
+## Coordination, placement, and recovery
+
+| Source | What to read it for | Prerequisite and caution |
+| --- | --- | --- |
+| **59. [Conflict-free Replicated Data Types](https://perso.lip6.fr/Marc.Shapiro/papers/2011/CRDTs_SSS-2011.pdf)** — Marc Shapiro and coauthors, SSS 2011. | Conditions that make independently updated replicas converge. | Trace the grow-only counter. Give each component a single writer. |
+| **60. [Coordination Avoidance in Database Systems](https://www.vldb.org/pvldb/vol8/p185-bailis.pdf)** — Peter Bailis and coauthors, PVLDB, 2014. | Invariant confluence for transactions and a merge operator. | Try two locally valid reservations for one seat. Check whether their merge preserves the promise. |
+| **61. [Consistent Hashing and Random Trees](https://people.csail.mit.edu/karger/Papers/web.pdf)** — David Karger and coauthors, STOC 1997. | How cache assignments change as the set of caches changes. | Trace a new token on a ring before adding replication or handoff rules. |
+| **62. [Dynamo: Amazon’s Highly Available Key-value Store](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)** — Giuseppe DeCandia and coauthors, SOSP 2007. | Preference lists, object versioning, and hinted handoff. | Distinguish the paper’s Dynamo system from later services with similar names. |
+| **63. [Distributed Snapshots: Determining Global States of Distributed Systems](https://lamport.azurewebsites.net/pubs/chandy.pdf)** — K. Mani Chandy and Leslie Lamport, ACM TOCS, 1985. | Recording process and channel states during a computation. | A send may fall inside a consistent cut while the matching receive falls outside it. Account for the message. |
+| **64. [Lightweight Asynchronous Snapshots for Distributed Dataflows](https://arxiv.org/abs/1506.08603)** — Paris Carbone and coauthors, 2015. | How stream-processing barriers align local checkpoints. | First trace an acyclic dataflow. Feedback edges require additional handling. |
+| **65. [Leases: An Efficient Fault-Tolerant Mechanism for Distributed File Cache Consistency](https://web.stanford.edu/class/cs240/readings/leases.pdf)** — Cary G. Gray and David R. Cheriton, SOSP 1989. | Time-limited rights and their effect on cache consistency. | Write down the clock-drift assumption and what the server must remember or wait for after recovery. |
+| **66. [The Chubby lock service for loosely-coupled distributed systems](https://research.google/pubs/the-chubby-lock-service-for-loosely-coupled-distributed-systems/)** — Mike Burrows, OSDI 2006. | Sequencers and lock generations at an external resource. | Follow a delayed request all the way to the recipient that validates it. |
+
+## Message ordering, validator trust, and selection
+
+| Source | What to read it for | Prerequisite and caution |
+| --- | --- | --- |
+| **67. [Lightweight Causal and Atomic Group Multicast](https://ntrs.nasa.gov/citations/19910009352)** — Kenneth Birman, André Schiper, and Pat Stephenson, 1991. | Group multicast in ISIS and the ordering guarantees of CBCAST and ABCAST. | Draw two concurrent sends and specify the destination group. Read alongside Chandra and Toueg in entry 37. |
+| **68. [There Is More Consensus in Egalitarian Parliaments](https://www.cs.cmu.edu/~dga/papers/epaxos-sosp2013.pdf)** — Iulian Moraru, David G. Andersen, and Michael Kaminsky, SOSP 2013. | Command dependencies and the fast path in the original EPaxos design. | A committed command may still have dependencies to execute. Read the later recovery analysis alongside the original. |
+| **69. [On the correctness of Egalitarian Paxos](https://arxiv.org/abs/1906.10917)** — Pierre Sutra, 2019. | A disagreement over dependencies in an earlier EPaxos specification and implementation. | Identify the version examined before carrying the finding over to another design. |
+| **70. [EPaxos Revisited](https://www.usenix.org/conference/nsdi21/presentation/tollman)** — Sarah Tollman, Seo Jin Park, and John Ousterhout, NSDI 2021. | Measurements of commit and execution latency under different workloads. | Check the workload’s contention and the latency endpoint before comparing numbers. |
+| **71. [Making Democracy Work: Fixing and Simplifying Egalitarian Paxos](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2025.22)** — Fedor Ryabinin, Alexey Gotsman, and Pierre Sutra, OPODIS 2025. | Revised recovery and the proof for EPaxos*. | Keep the corrected variant and its assumptions attached to the proof. |
+| **72. [The Stellar Consensus Protocol](https://stellar.org/papers/stellar-consensus-protocol.pdf)** — David Mazières, 2015. | Quorum slices, federated voting, nomination, and ballots. | Construct all quorums from each validator’s slices before making an availability claim. |
+| **73. [Federated Byzantine Quorum Systems](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2018.17)** — Álvaro García-Pérez and Alexey Gotsman, OPODIS 2018. | Formal analysis of quorum intersection and intact validators. | Track which participants still have the requisite intersection after failures. |
+| **74. [Deconstructing Stellar Consensus](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2019.5)** — Álvaro García-Pérez and Maria A. Schett, OPODIS 2019. | How federated voting supports the consensus argument. | Check which participants receive each guarantee and which timing conditions the proof needs. |
+| **75. [Verifiable Random Functions (VRFs)](https://www.rfc-editor.org/rfc/rfc9381.html)** — Sharon Goldberg and coauthors, RFC 9381, 2023. | What verification establishes for a public key, an input, and a proof. | The protocol using the VRF must define the round, role, and eligible weight. |
+| **76. [Algorand: Scaling Byzantine Agreements for Cryptocurrencies](https://people.csail.mit.edu/nickolai/papers/gilad-algorand.pdf)** — Yossi Gilad and coauthors, SOSP 2017. | Private stake-weighted selection and how agreement uses the selected committees. | Recompute the binomial example before interpreting committee size. Use this paper for the 2017 design. |
 
 ## Turn reading into a useful contribution
 
