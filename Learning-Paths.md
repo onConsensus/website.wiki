@@ -83,6 +83,27 @@ Compare [Viewstamped Replication and Zab](https://github.com/onConsensus/website
 
 **Deliverable:** a comparison table covering participant weights, failures, timing, decision evidence, leader changes, data availability, recovery, and omitted concerns. Leave a cell unresolved when the selected source does not establish the answer.
 
+## Route 8 — Coordinating replicated data
+
+You run a booking service in two regions. They can lose contact, change storage owners, and receive messages in different orders. Work through one failure at a time.
+
+1. Start with [CRDTs and coordination avoidance](https://github.com/onConsensus/website/wiki/CRDTs-and-Coordination-Avoidance). Compare a counter of booking requests with a promise that one customer holds the last seat. For each, write down what a region may acknowledge while disconnected.
+2. Use [Consistent hashing and replication](https://github.com/onConsensus/website/wiki/Consistent-Hashing-and-Replication) to move a key to a new server. Mark the moment the new server has every acknowledged write. Then use [Leases and fencing tokens](https://github.com/onConsensus/website/wiki/Leases-and-Fencing-Tokens) to identify the moment a delayed request from the old owner becomes harmless.
+3. Read [Distributed snapshots and consistent cuts](https://github.com/onConsensus/website/wiki/Distributed-Snapshots-and-Consistent-Cuts). Draw a cut through a transfer between regions. Account for the unit at its source, at its destination, or on the channel.
+4. Read [Atomic broadcast and group communication](https://github.com/onConsensus/website/wiki/Atomic-Broadcast-and-Group-Communication) and [Leaderless consensus and EPaxos](https://github.com/onConsensus/website/wiki/Leaderless-Consensus-and-EPaxos). Classify three operations — count a visit, reserve seat 12, and read the holder of seat 12 — according to which pairs need an agreed order. Explain how the reply returned by each operation affects your classification.
+
+**Checkpoint.** Trace a request that timed out, moved to a new owner, and was retried. Indicate who can accept the retry, where duplicate effects are detected, and what ordering guarantee a later reader needs.
+
+## Route 9 — Validator trust and selection
+
+Start with [Fault models and quorums](https://github.com/onConsensus/website/wiki/Fault-Models-and-Quorums), then compare two ways to decide whose messages count.
+
+1. In [Federated Byzantine agreement](https://github.com/onConsensus/website/wiki/Federated-Byzantine-Agreement), enumerate the quorums from the four configured validators’ slices. Remove one validator at a time and record whether the others can still form a quorum.
+2. In [Verifiable randomness and leader selection](https://github.com/onConsensus/website/wiki/Verifiable-Randomness-and-Leader-Selection), verify the weight of a participant with two units of stake in the example committee. Explain what another participant could infer before the proof was published.
+3. Return to [Proof of stake and finality](https://github.com/onConsensus/website/wiki/Proof-of-Stake-and-Finality). Choose a protocol and identify the additional evidence a reader needs before treating a block as decided.
+
+**Checkpoint.** Explain why an unavailable validator’s identity matters in the slice example and why an expected committee size does not tell an observer how many votes arrived in a particular round.
+
 ## A reusable study method
 
 Before reading, write one question. During reading, record each unfamiliar term in the [glossary](https://github.com/onConsensus/website/wiki/Glossary). After reading, close the page and explain the mechanism with a concrete example. Reopen it to check the assumptions you omitted. The questions and answer notes on the protocol pages provide a quick self-check.
