@@ -4,9 +4,16 @@ Welcome to the onConsensus learning wiki. It brings together explanations, worke
 
 **Start here:** [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths) · [Consensus fundamentals](https://github.com/onConsensus/website/wiki/Consensus-Fundamentals) · [Glossary](https://github.com/onConsensus/website/wiki/Glossary)
 
-## New in the expanded edition
+## Eight new subjects
 
-The wiki now contains **30 learning and project pages**. The expansion adds consistency and CAP, transaction commit, logical clocks and failure detectors, Viewstamped Replication and Zab, Tendermint and CometBFT, DAG-based consensus, production replication, security, and formal verification.
+The wiki now contains **38 learning and project pages**. Pick a question to explore. Each guide includes a worked example, an exercise with a solution, and links to the original research.
+
+| If you want to understand… | Start with |
+| --- | --- |
+| Which operations disconnected replicas can safely accept, and where their data should live | [CRDTs and coordination avoidance](https://github.com/onConsensus/website/wiki/CRDTs-and-Coordination-Avoidance) · [Consistent hashing and replication](https://github.com/onConsensus/website/wiki/Consistent-Hashing-and-Replication) |
+| How to account for a message in transit or a write from a former owner | [Distributed snapshots and consistent cuts](https://github.com/onConsensus/website/wiki/Distributed-Snapshots-and-Consistent-Cuts) · [Leases and fencing tokens](https://github.com/onConsensus/website/wiki/Leases-and-Fencing-Tokens) |
+| When replicas need one delivery order and when only conflicting commands need ordering | [Atomic broadcast and group communication](https://github.com/onConsensus/website/wiki/Atomic-Broadcast-and-Group-Communication) · [Leaderless consensus and EPaxos](https://github.com/onConsensus/website/wiki/Leaderless-Consensus-and-EPaxos) |
+| How a validator chooses whom to trust or proves it was selected to vote | [Federated Byzantine agreement](https://github.com/onConsensus/website/wiki/Federated-Byzantine-Agreement) · [Verifiable randomness and leader selection](https://github.com/onConsensus/website/wiki/Verifiable-Randomness-and-Leader-Selection) |
 
 For applied study, start with the four [system case studies](https://github.com/onConsensus/website/wiki/Consensus-Case-Studies), work through the nine [exercises and solutions](https://github.com/onConsensus/website/wiki/Exercises-and-Solutions), or complete the [protocol design worksheet](https://github.com/onConsensus/website/wiki/Protocol-Design-Worksheet).
 
