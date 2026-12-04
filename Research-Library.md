@@ -1,4 +1,4 @@
-This is an annotated starting library of **26 primary sources**: original papers, protocol specifications, standards, and first-party engineering accounts. Read it alongside the wiki explanations, then return to the original model before making a technical claim.
+This is an annotated library of **58 primary sources**: original papers, protocol specifications, standards, and first-party engineering accounts. Read it alongside the wiki explanations, then return to the original model before making a technical claim. Entries 27–58 accompany the expanded guides, case studies, and exercises.
 
 **Suggested order:** [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths). A paper's publication year, an implementation's version, and a living document's retrieval date answer different questions. Living documents below were checked on **3 December 2026**.
 
@@ -53,6 +53,66 @@ Use the “caution” column as a prompt for your own questions, not a dismissal
 | **24. [EIP-4844: Shard Blob Transactions](https://eips.ethereum.org/EIPS/eip-4844)** — Vitalik Buterin and coauthors, created 2022. | Ethereum's original blob-transaction design and separation of commitments from execution-accessible data. | Know rollups. Original capacity constants are not a promise about later upgrades; availability is not permanent archival storage. |
 | **25. [EIP-1: EIP Purpose and Guidelines](https://eips.ethereum.org/EIPS/eip-1)** — Martin Becze, Hudson Jameson, and contributors; created 2015, living document. | How Ethereum proposals are specified, reviewed, and documented. | No protocol mathematics required. Proposal status does not by itself establish deployment on a particular network. |
 | **26. [BIP-3: Updated BIP Process](https://github.com/bitcoin/bips/blob/master/bip-0003.md)** — Murch; assigned 2025, living process. | Bitcoin's updated proposal-publication process and status meanings. | Read the status definitions. Publication is not automatic adoption; this process replaced BIP-2. |
+
+## Consistency, transactions, and time
+
+Start with [Consistency and CAP](https://github.com/onConsensus/website/wiki/Consistency-and-CAP), [Transaction commit and consensus](https://github.com/onConsensus/website/wiki/Transaction-Commit-and-Consensus), and [Time, clocks, and failure detectors](https://github.com/onConsensus/website/wiki/Time-Clocks-and-Failure-Detectors).
+
+| Source | What to read it for | Prerequisite and caution |
+| --- | --- | --- |
+| **27. [Linearizability: A Correctness Condition for Concurrent Objects](https://www.cs.columbia.edu/~wing/publications/HerlihyWing90.pdf)** — Maurice Herlihy and Jeannette Wing, 1990. | Operation histories and real-time precedence. | Know sequential specifications. Separate object operations from multi-operation transactions. |
+| **28. [Brewer's Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services](https://cs.nyu.edu/~apanda/classes/sp25/papers/gilbert02brewers.pdf)** — Seth Gilbert and Nancy Lynch, 2002. | The formal CAP impossibility. | Know linearizability. Formal availability is not an uptime percentage. |
+| **29. [Perspectives on the CAP Theorem](https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf)** — Seth Gilbert and Nancy Lynch, 2012. | CAP's scope and service assumptions. | Read the original proof first; this is a later perspective. |
+| **30. [Transaction Isolation](https://www.postgresql.org/docs/18/transaction-iso.html)** — PostgreSQL Global Development Group; version 18 documentation. | Isolation levels and serialization anomalies. | Know transactions. Semantics and retry requirements are implementation-specific. |
+| **31. [Consensus on Transaction Commit](https://arxiv.org/pdf/cs/0408036)** — Jim Gray and Leslie Lamport; 2004 manuscript, journal 2006. | Paxos Commit and participant outcomes. | Know Paxos and two-phase commit. Preserve the progress assumptions. |
+| **32. [Nonblocking Commit Protocols](https://www.cs.purdue.edu/homes/bb/cs542-23Fall/readings/reliability/Nonblock-Skeen-81.pdf)** — Dale Skeen, 1981. | Commit blocking and recovery. | Know atomic commit. Reliable communication and failure detection are explicit assumptions. |
+| **33. [Spanner: Google's Globally-Distributed Database](https://www.usenix.org/system/files/conference/osdi12/osdi12-final-16.pdf)** — James Corbett and coauthors, OSDI 2012. | Replication, transactions, and clock uncertainty. | Know Paxos and two-phase commit. This describes the 2012 architecture. |
+| **34. [Time, Clocks, and the Ordering of Events in a Distributed System](https://lamport.azurewebsites.net/pubs/time-clocks.pdf)** — Leslie Lamport, 1978. | Causality and logical clocks. | Know message events. Timestamp order does not imply causal dependence. |
+| **35. [Virtual Time and Global States of Distributed Systems](https://vs.inf.ethz.ch/publ/papers/VirtTimeGlobStates.pdf)** — Friedemann Mattern, 1989 proceedings. | Vector clocks and causal partial orders. | Know Lamport clocks. State the participants and clock convention. |
+| **36. [Timestamps in Message-Passing Systems That Preserve the Partial Ordering](https://www.cs.uky.edu/~manivann/cs570/Fidge.pdf)** — Colin Fidge, 1988. | Timestamp arrays preserving causal information. | Know message causality. Compare algorithm conventions before combining examples. |
+| **37. [Unreliable Failure Detectors for Reliable Distributed Systems](https://www.dsc.ufcg.edu.br/~fubica/papers/FD/CT1996.pdf)** — Tushar Chandra and Sam Toueg, 1996. | Completeness, accuracy, and consensus. | Know asynchronous crash models. Eventual weak accuracy protects at least one correct process. |
+
+## Additional replication and DAG protocols
+
+Read with [Viewstamped Replication and Zab](https://github.com/onConsensus/website/wiki/Viewstamped-Replication-and-Zab), [Tendermint and CometBFT](https://github.com/onConsensus/website/wiki/Tendermint-and-CometBFT), and [DAG-based consensus](https://github.com/onConsensus/website/wiki/DAG-Based-Consensus).
+
+| Source | What to read it for | Prerequisite and caution |
+| --- | --- | --- |
+| **38. [Viewstamped Replication Revisited](https://dspace.mit.edu/entities/publication/80846d94-fcd3-40e6-87fb-8d91fe99a5d1)** — Barbara Liskov and James Cowling, 2012. | Primary changes and preserved histories. | Know crash quorums. Read the diskless-recovery correction in entry 40. |
+| **39. [Zab: High-performance broadcast for primary-backup systems](https://www.cs.cornell.edu/courses/cs6452/2012sp/papers/zab-ieee.pdf)** — Flavio Junqueira, Benjamin Reed, Marco Serafini, 2011. | Primary-order broadcast and dependent updates. | Know crash recovery. Distinguish Zab from ZooKeeper's complete API. |
+| **40. [Recovering Shared Objects Without Stable Storage](https://doi.org/10.4230/LIPIcs.DISC.2017.36)** — Ellis Michael, Dan Ports, Naveen Sharma, Adriana Szekeres, 2017. | Recovery flaws caused by overlapping failures. | Know quorum promises. Findings concern specific published recovery mechanisms. |
+| **41. [The latest gossip on BFT consensus](https://arxiv.org/abs/1807.04938)** — Ethan Buchman, Jae Kwon, Zarko Milosevic; 2018, revised 2019. | Tendermint votes, locks, and termination. | Know weighted BFT. Preserve its gossip and timing assumptions. |
+| **42. [CometBFT ABCI basic concepts](https://github.com/cometbft/cometbft/blob/main/spec/abci/abci%2B%2B_basic_concepts.md)** — CometBFT contributors; living specification. | Proposal processing, execution, and persistence. | Know replicated applications. Match the interface to the deployed release. |
+| **43. [Narwhal and Tusk: A DAG-based Mempool and Efficient BFT Consensus](https://arxiv.org/abs/2105.11827)** — George Danezis and coauthors; 2021 preprint, EuroSys 2022. | Separating dissemination from ordering. | Know certificates. Narwhal alone does not establish total order. |
+| **44. [All You Need is DAG](https://arxiv.org/abs/2102.08325)** — Idit Keidar and coauthors, PODC 2021. | DAG-Rider and asynchronous atomic broadcast. | Know reliable broadcast. Include shared-randomness requirements. |
+| **45. [Bullshark: DAG BFT Protocols Made Practical](https://arxiv.org/abs/2201.05677)** — Alexander Spiegelman and coauthors, CCS 2022. | Asynchronous ordering and a timely-network fast path. | Know DAG histories. Separate its variants and fairness qualifications. |
+| **46. [Bullshark: The Partially Synchronous Version](https://arxiv.org/abs/2209.05633)** — Alexander Spiegelman and coauthors, 2022. | Anchors, support, and deterministic ordering. | Know quorum intersection. Its liveness requires eventual synchrony. |
+
+## Implementation, security, and verification
+
+Use [State-machine replication in practice](https://github.com/onConsensus/website/wiki/State-Machine-Replication-in-Practice), [Consensus security and threat models](https://github.com/onConsensus/website/wiki/Consensus-Security-and-Threat-Models), and [Formal verification and model checking](https://github.com/onConsensus/website/wiki/Formal-Verification-and-Model-Checking) as companion guides.
+
+| Source | What to read it for | Prerequisite and caution |
+| --- | --- | --- |
+| **47. [Consensus: Bridging Theory and Practice](https://ongardie.net/var/blurbs/pubs/dissertation.pdf)** — Diego Ongaro, 2014. | Raft integration, client sessions, and snapshots. | Know Raft. Chapters 2, 5, and 6 connect the mechanism to service behavior. |
+| **48. [etcd-io/raft integration documentation](https://github.com/etcd-io/raft)** — etcd-io/raft maintainers; living documentation. | Storage, messages, and the `Ready` contract. | Know Raft. Pin a version before implementing the integration. |
+| **49. [Making retries safe with idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/)** — Malcolm Featonby, Amazon Builders' Library. | Request identities and ambiguous outcomes. | Know retries. Retention and changed parameters belong in the contract. |
+| **50. [The Sybil Attack](https://www.microsoft.com/en-us/research/wp-content/uploads/2002/01/IPTPS2002.pdf)** — John Douceur, 2002. | Identities versus independent participants. | Know public keys. Carry the formal model into its conclusions. |
+| **51. [Eclipse Attacks on Bitcoin's Peer-to-Peer Network](https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/heilman)** — Ethan Heilman and coauthors, 2015. | Adversarial control of a node's network view. | Know Bitcoin networking. Historical results are not current-release vulnerability claims. |
+| **52. [Majority Is Not Enough: Bitcoin Mining Is Vulnerable](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)** — Ittay Eyal and Emin Gün Sirer, 2014. | Strategic mining and incentive assumptions. | Know probability. Profitability thresholds depend on the model. |
+| **53. [Specifying Systems](https://lamport.azurewebsites.net/tla/book.html)** — Leslie Lamport, 2002. | TLA+ specifications, fairness, and model checking. | Know logic. Distinguish a model from its implementation. |
+| **54. [Verdi: A Framework for Implementing and Formally Verifying Distributed Systems](https://homes.cs.washington.edu/~mernst/pubs/verify-distsystem-pldi2015.pdf)** — James Wilcox and coauthors, PLDI 2015. | Verified implementations and explicit network semantics. | Know proof assistants. The 2015 framework supports safety, not liveness. |
+| **55. [IronFleet: Proving Practical Distributed Systems Correct](https://www.microsoft.com/en-us/research/wp-content/uploads/2015/10/ironfleet.pdf)** — Chris Hawblitzel and coauthors, SOSP 2015. | Refinement and implementation proofs. | Know invariants. Safety and liveness retain explicit trusted-platform and progress assumptions. |
+
+## System case studies
+
+Read these alongside [Consensus case studies](https://github.com/onConsensus/website/wiki/Consensus-Case-Studies); Spanner is listed in entry 33.
+
+| Source | What to read it for | Prerequisite and caution |
+| --- | --- | --- |
+| **56. [etcd API guarantees](https://etcd.io/docs/v3.6/learning/api_guarantees/)** — etcd project; version 3.6. | KV, read, and watch contracts. | Know linearizability. Check the selected operation and mode. |
+| **57. [ZooKeeper: Wait-free coordination for Internet-scale systems](https://www.usenix.org/legacy/event/atc10/tech/full_papers/Hunt.pdf)** — Patrick Hunt, Mahadev Konar, Flavio Junqueira, Benjamin Reed, 2010. | A coordination API built over ordered updates. | Know Zab. Local reads and client ordering need separate attention. |
+| **58. [FoundationDB: A Distributed Unbundled Transactional Key Value Store](https://www.foundationdb.org/files/fdb-paper.pdf)** — Jingyu Zhou and coauthors, SIGMOD 2021. | Transaction roles, recovery, and deterministic simulation. | Know transactions. Follow each subsystem's replication contract separately. |
 
 ## Turn reading into a useful contribution
 
