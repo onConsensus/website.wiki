@@ -20,6 +20,15 @@
 - [Conformal prediction and abstention](https://github.com/onConsensus/website/wiki/Conformal-Prediction-and-Abstention)
 - [Machine unlearning and deletion evidence](https://github.com/onConsensus/website/wiki/Machine-Unlearning-and-Deletion-Evidence)
 
+### Models and research methods
+
+- [Graph neural networks for security analysis](https://github.com/onConsensus/website/wiki/Graph-Neural-Networks-for-Security-Analysis)
+- [Contrastive learning for security telemetry](https://github.com/onConsensus/website/wiki/Contrastive-Learning-for-Security-Telemetry)
+- [Knowledge distillation and private teacher ensembles](https://github.com/onConsensus/website/wiki/Knowledge-Distillation-and-Private-Teacher-Ensembles)
+- [Active learning and human review](https://github.com/onConsensus/website/wiki/Active-Learning-and-Human-Review)
+- [Causal inference for security experiments](https://github.com/onConsensus/website/wiki/Causal-Inference-for-Security-Experiments)
+- [Sequential testing and alert evaluation](https://github.com/onConsensus/website/wiki/Sequential-Testing-and-Alert-Evaluation)
+
 ### Distributed machine learning
 
 - [Distributed training and AllReduce](https://github.com/onConsensus/website/wiki/Distributed-Training-and-AllReduce)
@@ -55,6 +64,8 @@
 - [Atomic registers and ABD](https://github.com/onConsensus/website/wiki/Atomic-Registers-and-ABD)
 - [Causal consistency and session guarantees](https://github.com/onConsensus/website/wiki/Causal-Consistency-and-Session-Guarantees)
 - [Deterministic transaction ordering](https://github.com/onConsensus/website/wiki/Deterministic-Transaction-Ordering)
+
+- [Escrow transactions and bounded counters](https://github.com/onConsensus/website/wiki/Escrow-Transactions-and-Bounded-Counters)
 
 ### Protocols
 
@@ -92,12 +103,18 @@
 - [BLS aggregate signatures](https://github.com/onConsensus/website/wiki/BLS-Aggregate-Signatures)
 - [Verifiable delay functions](https://github.com/onConsensus/website/wiki/Verifiable-Delay-Functions)
 
+- [Authenticated encryption and nonce management](https://github.com/onConsensus/website/wiki/Authenticated-Encryption-and-Nonce-Management)
+- [Password-authenticated key exchange and OPAQUE](https://github.com/onConsensus/website/wiki/Password-Authenticated-Key-Exchange-and-OPAQUE)
+- [Blind signatures and Privacy Pass](https://github.com/onConsensus/website/wiki/Blind-Signatures-and-Privacy-Pass)
+
 ### Network and membership
 
 - [Gossip and epidemic dissemination](https://github.com/onConsensus/website/wiki/Gossip-and-Epidemic-Dissemination)
 - [Erasure coding and data availability sampling](https://github.com/onConsensus/website/wiki/Erasure-Coding-and-Data-Availability-Sampling)
 - [Light clients and verification](https://github.com/onConsensus/website/wiki/Light-Clients-and-Verification)
 - [Reconfiguration and joint consensus](https://github.com/onConsensus/website/wiki/Reconfiguration-and-Joint-Consensus)
+
+- [Reliable broadcast and Byzantine dissemination](https://github.com/onConsensus/website/wiki/Reliable-Broadcast-and-Byzantine-Dissemination)
 
 ### Private computation
 
@@ -120,6 +137,8 @@
 
 - [Atomic cross-shard transactions](https://github.com/onConsensus/website/wiki/Atomic-Cross-Shard-Transactions)
 - [Deterministic replay and event sourcing](https://github.com/onConsensus/website/wiki/Deterministic-Replay-and-Event-Sourcing)
+
+- [Distributed deadlocks and wait-for graphs](https://github.com/onConsensus/website/wiki/Distributed-Deadlocks-and-Wait-For-Graphs)
 
 ### Study and research
 
