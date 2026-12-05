@@ -14,6 +14,12 @@
 - [Neural network inference on encrypted data](https://github.com/onConsensus/website/wiki/Neural-Network-Inference-on-Encrypted-Data)
 - [Zero-knowledge proofs for machine learning](https://github.com/onConsensus/website/wiki/Zero-Knowledge-Proofs-for-Machine-Learning)
 
+- [Attention and transformers for log analysis](https://github.com/onConsensus/website/wiki/Attention-and-Transformers-for-Log-Analysis)
+- [Data curation and label quality](https://github.com/onConsensus/website/wiki/Data-Curation-and-Label-Quality-for-Security-Research)
+- [Calibration of security models](https://github.com/onConsensus/website/wiki/Calibration-of-Security-Models)
+- [Conformal prediction and abstention](https://github.com/onConsensus/website/wiki/Conformal-Prediction-and-Abstention)
+- [Machine unlearning and deletion evidence](https://github.com/onConsensus/website/wiki/Machine-Unlearning-and-Deletion-Evidence)
+
 ### Distributed machine learning
 
 - [Distributed training and AllReduce](https://github.com/onConsensus/website/wiki/Distributed-Training-and-AllReduce)
@@ -82,6 +88,10 @@
 - [SNARKs and STARKs](https://github.com/onConsensus/website/wiki/SNARKs-and-STARKs)
 - [Post-quantum digital signatures](https://github.com/onConsensus/website/wiki/Digital-Signatures-for-Quantum-Resistance)
 
+- [Key establishment and ML-KEM](https://github.com/onConsensus/website/wiki/Key-Establishment-and-ML-KEM)
+- [BLS aggregate signatures](https://github.com/onConsensus/website/wiki/BLS-Aggregate-Signatures)
+- [Verifiable delay functions](https://github.com/onConsensus/website/wiki/Verifiable-Delay-Functions)
+
 ### Network and membership
 
 - [Gossip and epidemic dissemination](https://github.com/onConsensus/website/wiki/Gossip-and-Epidemic-Dissemination)
@@ -95,6 +105,9 @@
 - [Homomorphic encryption](https://github.com/onConsensus/website/wiki/Homomorphic-Encryption)
 - [Private set intersection](https://github.com/onConsensus/website/wiki/Private-Set-Intersection)
 
+- [Oblivious transfer and garbled circuits](https://github.com/onConsensus/website/wiki/Oblivious-Transfer-and-Garbled-Circuits)
+- [Private information retrieval](https://github.com/onConsensus/website/wiki/Private-Information-Retrieval)
+
 ### Engineering and security
 
 - [Replication in practice](https://github.com/onConsensus/website/wiki/State-Machine-Replication-in-Practice)
@@ -104,6 +117,9 @@
 - [Cryptography and zero knowledge](https://github.com/onConsensus/website/wiki/Cryptography-and-Zero-Knowledge)
 - [Data availability and rollups](https://github.com/onConsensus/website/wiki/Data-Availability-and-Rollups)
 - [Governance and upgrades](https://github.com/onConsensus/website/wiki/Governance-and-Upgrades)
+
+- [Atomic cross-shard transactions](https://github.com/onConsensus/website/wiki/Atomic-Cross-Shard-Transactions)
+- [Deterministic replay and event sourcing](https://github.com/onConsensus/website/wiki/Deterministic-Replay-and-Event-Sourcing)
 
 ### Study and research
 
