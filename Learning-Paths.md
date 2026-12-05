@@ -139,6 +139,37 @@ A client receives a payment receipt, some block data, and a header from a peer. 
 
 **Checkpoint.** Record what supports each claim in the receipt. Distinguish inclusion in a block, acceptance of the header, and the ability to reconstruct the data. Identify which pieces remain unknown when a peer supplies only a valid Merkle path.
 
+## Route 13 — Computing with private inputs
+
+Two organisations want to collaborate. Begin by writing down who supplies the inputs, who performs the computation, and who receives which result.
+
+1. Reconstruct the regional total in [Secure multiparty computation](https://github.com/onConsensus/website/wiki/Secure-Multiparty-Computation) using two servers’ column sums. List what changes if two servers pool their individual shares.
+2. In [Homomorphic encryption](https://github.com/onConsensus/website/wiki/Homomorphic-Encryption), compute the score for three categories using public weights. Work out what the recipient learns if the archive also publishes a subtotal.
+3. In [Private set intersection](https://github.com/onConsensus/website/wiki/Private-Set-Intersection), write down three possible permissions for the same two library catalogs — see matching editions, see their count, or see the number of copies held for those matches.
+
+**Checkpoint.** Choose the least revealing output that still answers the libraries’ shipping question. Explain what the result recipient can infer using its own holdings, even if the cryptography works exactly as designed.
+
+## Route 14 — Evidence for a decision
+
+A missing message, an undecided marker, and a published random bit tell a participant different things. Follow an operation from proposal to decision in each example.
+
+1. In [Fast Paxos](https://github.com/onConsensus/website/wiki/Fast-Paxos), reconstruct the two possible sets of missing votes. Identify the case in which the next coordinator must carry a particular value forward.
+2. In [Practical Byzantine Fault Tolerance (PBFT)](https://github.com/onConsensus/website/wiki/Practical-Byzantine-Fault-Tolerance), use the four-replica dispatch trace to compare a replica’s prepared record, its local commit, and the client’s matching execution replies.
+3. In [Ben-Or’s randomized consensus](https://github.com/onConsensus/website/wiki/Randomized-Consensus-with-Private-Coins), give one station an undecided marker and one concrete proposal. Decide whether the station can choose, adopt an estimate, or toss a private coin.
+4. Compare this with [Common coins and randomness beacons](https://github.com/onConsensus/website/wiki/Common-Coins-and-Randomness-Beacons). Record who can learn the public draw and at what point the agreement algorithm needs randomness to become available.
+
+**Checkpoint.** Draw a four-column table for two of these protocols. Record an observation, its sender, the conclusion it permits, and the conclusion that still requires another message. Include a row for a participant that hears a reply twice.
+
+## Route 15 — What a storage client can observe
+
+A service promises to keep a value readable across failures, to show users the consequences of their own updates, and to order transactions that touch several partitions. Examine each promise in a different model.
+
+1. Follow one interrupted write through [Atomic registers and ABD](https://github.com/onConsensus/website/wiki/Atomic-Registers-and-ABD). Identify which quorum communication lets a later reader preserve a value another reader has returned.
+2. Use [Causal consistency and session guarantees](https://github.com/onConsensus/website/wiki/Causal-Consistency-and-Session-Guarantees) to follow a client across replicas. Decide which prior reads and writes constrain the answer at its new location.
+3. In [Deterministic transaction ordering](https://github.com/onConsensus/website/wiki/Deterministic-Transaction-Ordering), trace two transactions that contend for a record. Compare their agreed input order, the data each transaction needs, and the point when a client can learn its result.
+
+**Checkpoint.** Describe three histories: one that would violate a register’s real-time ordering, one that would violate a session guarantee after a replica switch, and one in which an agreed transaction order still leaves a participant waiting for data.
+
 ## A reusable study method
 
 Before reading, write one question. During reading, record each unfamiliar term in the [glossary](https://github.com/onConsensus/website/wiki/Glossary). After reading, close the page and explain the mechanism with a concrete example. Reopen it to check the assumptions you omitted. The questions and answer notes on the protocol pages provide a quick self-check.
