@@ -2,6 +2,21 @@ A consensus protocol can make machines agree under existing rules. It does not d
 
 **Prerequisites:** [Fault models and quorums](https://github.com/onConsensus/website/wiki/Fault-Models-and-Quorums). **Learning goals:** distinguish social agreement from protocol agreement, reason about changing membership, and evaluate upgrade authority.
 
+## Governance study guide
+
+Use this page as an introduction to twelve deeper guides. They examine the institutions that authorize a change, the rules used to decide it, and the evidence needed to review its consequences. A correct tally, a valid signature, and a successful execution each answer a different question.
+
+| Question | Read |
+| --- | --- |
+| Who may decide, and how does a proposal become an accountable decision? | [Governance models and constitutions](https://github.com/onConsensus/website/wiki/Governance-Models-and-Constitutions) · [Proposal lifecycles and decision records](https://github.com/onConsensus/website/wiki/Proposal-Lifecycles-and-Decision-Records) |
+| How do delegation, abstentions, quorum, and approval interact? | [Token voting and delegation](https://github.com/onConsensus/website/wiki/Token-Voting-and-Delegation) · [Quorum rules and voting power](https://github.com/onConsensus/website/wiki/Quorum-Rules-and-Voting-Power) |
+| How can a community allocate shared funds and verify grant delivery? | [Quadratic voting and public-goods funding](https://github.com/onConsensus/website/wiki/Quadratic-Voting-and-Public-Goods-Funding) · [Treasury governance and grant accountability](https://github.com/onConsensus/website/wiki/Treasury-Governance-and-Grant-Accountability) |
+| Which powers delay, execute, or suspend a change? | [Timelocks and governance execution](https://github.com/onConsensus/website/wiki/Timelocks-and-Governance-Execution) · [Emergency powers and recovery](https://github.com/onConsensus/website/wiki/Emergency-Powers-and-Recovery) |
+| How can authority be captured, and what options exist when participants disagree? | [Governance attacks and capture resistance](https://github.com/onConsensus/website/wiki/Governance-Attacks-and-Capture-Resistance) · [Forks, exit, and dispute resolution](https://github.com/onConsensus/website/wiki/Forks-Exit-and-Dispute-Resolution) |
+| Who approves an AI service, and how should governance outcomes be evaluated? | [AI governance and model approval](https://github.com/onConsensus/website/wiki/AI-Governance-and-Model-Approval) · [Measuring governance health](https://github.com/onConsensus/website/wiki/Measuring-Governance-Health) |
+
+For an extended study sequence, follow routes 26–28 in [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths). All proposed charters, thresholds, budgets, and model-release gates in these guides are educational examples; they do not establish onConsensus operating policy.
+
 ## Three kinds of change
 
 | Change | Main question | Evidence to inspect |
@@ -51,6 +66,14 @@ For an onConsensus case study, record:
 
 Treat this as a proposed editorial worksheet, not a claim that onConsensus operates a blockchain or has adopted a particular governance constitution. “Rollback” also needs definition: reverting software and reversing finalized application effects are different operations.
 
+## Connect the decision to its consequences
+
+For a governance case study, preserve a linked record of the authority rule, proposal revision, evidence reviewed, decision, executable action, and observed outcome. Record which actor can intervene at each stage and whether that power is enforced technically or depends on an institutional commitment.
+
+A decision about an AI model should identify the application behavior it authorizes, including data access and tool permissions. A treasury decision should identify unpaid commitments as well as payments. An emergency decision should state both when exceptional authority expires and what evidence permits normal operation to resume. These distinctions make the decision reviewable after the immediate discussion has ended.
+
+The [governance measurement guide](https://github.com/onConsensus/website/wiki/Measuring-Governance-Health) supplies a worksheet for participation, concentration, deliberation, execution, and exceptions. Its metrics are descriptive evidence, not a single score proving fairness or security.
+
 ## Check your understanding
 
 - **Does sharing one member make old and new quorums intersect?** No; the example supplies disjoint majorities.
@@ -65,3 +88,4 @@ Treat this as a proposed editorial worksheet, not a claim that onConsensus opera
 - OpenZeppelin: [governance](https://docs.openzeppelin.com/contracts/5.x/governance) and [upgrades](https://docs.openzeppelin.com/contracts/5.x/learn/upgrading-smart-contracts), Contracts 5.x documentation.
 
 **Continue:** [Experiments and evaluation](https://github.com/onConsensus/website/wiki/Experiments-and-Evaluation) · [Contributing](https://github.com/onConsensus/website/wiki/Contributing) · [Research library](https://github.com/onConsensus/website/wiki/Research-Library).
+
