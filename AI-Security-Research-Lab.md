@@ -64,6 +64,19 @@ Use these proposed follow-up investigations to connect the lab to the newer guid
 | Two shards supply the permissions for the training job; one reply is delayed. | Use [Atomic cross-shard transactions](https://github.com/onConsensus/website/wiki/Atomic-Cross-Shard-Transactions) to identify the evidence still needed before releasing a prepared permit or issuing a replacement. |
 | The registry is rebuilt after a failure; should it rerun the current classifier? | Follow [Deterministic replay and event sourcing](https://github.com/onConsensus/website/wiki/Deterministic-Replay-and-Event-Sourcing). Recover the recorded decision, identify the snapshot boundary, and keep a new inference experiment separate from historical reconstruction. |
 
+## Plan a follow-up model study
+
+Suppose a proposed candidate B18 changes its event representation, uses unlabeled pretraining, and selects additional cases for analyst labeling. This is a new fictional research proposal; the existing B16 and B17 measurements above do not evaluate it.
+
+| Research task | Evidence to prepare |
+| --- | --- |
+| Determine what the representation uses | Follow [Graph neural networks](https://github.com/onConsensus/website/wiki/Graph-Neural-Networks-for-Security-Analysis) and [Contrastive learning](https://github.com/onConsensus/website/wiki/Contrastive-Learning-for-Security-Telemetry). Record a prediction deadline, graph-construction version, and justified transformations. Compare an event-feature baseline, a model trained from scratch, and a pretrained model on the same cases. |
+| Investigate a private teacher alternative | Use [Knowledge distillation and private teacher ensembles](https://github.com/onConsensus/website/wiki/Knowledge-Distillation-and-Private-Teacher-Ensembles). Identify teacher partitions, the privacy unit, permitted student inputs, noisy-label releases, and query accounting before making a privacy claim. |
+| Allocate human review without losing evaluation coverage | Use [Active learning and human review](https://github.com/onConsensus/website/wiki/Active-Learning-and-Human-Review). Keep acquisition labels distinct from an audit of the frozen candidate, and record the sampling design and adjudication policy. |
+| Evaluate the deployment's effect | Use [Causal inference](https://github.com/onConsensus/website/wiki/Causal-Inference-for-Security-Experiments) to specify the intervention and assignment unit. Use [Sequential testing](https://github.com/onConsensus/website/wiki/Sequential-Testing-and-Alert-Evaluation) to define when evidence may be inspected and which stopping rule applies. |
+
+**Study deliverable.** Produce a versioned proposal naming each comparison, its data, its denominator, and the decision it supports. If several components change together, add comparisons that can assess their individual contributions. Filling in this proposal supplies a plan; new observations are still required to evaluate B18.
+
 ## Exercise
 
 Tomorrow B17 passes its bundle checks and generates exactly 20 alerts from 200 sessions. The investigation team has labeled only those 20. Can the committee report recall for the day?
