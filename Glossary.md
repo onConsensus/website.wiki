@@ -147,8 +147,26 @@ Read [Cryptography and zero knowledge](https://github.com/onConsensus/website/wi
 | **Sequential error control** | An error guarantee that covers the analysis times and stopping behavior permitted by a specified statistical procedure. | [Guide](https://github.com/onConsensus/website/wiki/Sequential-Testing-and-Alert-Evaluation) |
 | **Acquisition policy** | The rule selecting which eligible examples receive labels for learning, distinct from the sampling policy used to audit performance. | [Guide](https://github.com/onConsensus/website/wiki/Active-Learning-and-Human-Review) |
 
+## Governance, authority, and accountability
+
+| Term | Meaning in this wiki | Worked example and sources |
+| --- | --- | --- |
+| **Governance constitution** | A documented allocation of decision rights, review powers, and rules for changing those rights. | [Guide](https://github.com/onConsensus/website/wiki/Governance-Models-and-Constitutions) |
+| **Decision record** | A versioned account of what was authorized, by whom, under which rule, using which evidence, and with which conditions. | [Guide](https://github.com/onConsensus/website/wiki/Proposal-Lifecycles-and-Decision-Records) |
+| **Voting delegation** | Assignment of voting authority under explicit scope, timing, and forwarding rules; it need not transfer asset ownership. | [Guide](https://github.com/onConsensus/website/wiki/Token-Voting-and-Delegation) |
+| **Governance quorum** | A required amount of qualifying participation, distinct from the rule deciding whether support is sufficient. | [Guide](https://github.com/onConsensus/website/wiki/Quorum-Rules-and-Voting-Power) |
+| **Quadratic funding match** | A subsidy calculated from contributions using a specified square-root aggregation rule, subject to stated identity and budget assumptions. | [Guide](https://github.com/onConsensus/website/wiki/Quadratic-Voting-and-Public-Goods-Funding) |
+| **Unpaid commitment** | An approved resource obligation that remains reserved but has not yet been paid or validly released. | [Guide](https://github.com/onConsensus/website/wiki/Treasury-Governance-and-Grant-Accountability) |
+| **Governance timelock** | An enforced waiting period on a particular execution path, whose protection depends on permissions, observation, and usable response options. | [Guide](https://github.com/onConsensus/website/wiki/Timelocks-and-Governance-Execution) |
+| **Emergency authorization sunset** | The expiry of exceptional authority, which must be distinguished from evidence that normal operation can safely resume. | [Guide](https://github.com/onConsensus/website/wiki/Emergency-Powers-and-Recovery) |
+| **Governance capture** | Effective control that redirects a system against its intended process or stakeholders through voting or another source of authority. | [Guide](https://github.com/onConsensus/website/wiki/Governance-Attacks-and-Capture-Resistance) |
+| **Fork and exit constraints** | The operational and institutional dependencies that limit what participants can migrate when software or ledger rules diverge. | [Guide](https://github.com/onConsensus/website/wiki/Forks-Exit-and-Dispute-Resolution) |
+| **Model approval scope** | The specific artifact bundle, application behavior, population, and conditions covered by a deployment decision. | [Guide](https://github.com/onConsensus/website/wiki/AI-Governance-and-Model-Approval) |
+| **Effective number of voting shares** | The reciprocal of a squared-share concentration sum for a declared distribution; it is not a count of independent people or a safety threshold. | [Guide](https://github.com/onConsensus/website/wiki/Measuring-Governance-Health) |
+
 ## Terms that should trigger a follow-up question
 
 When someone says **“secure,”** ask against which adversary. For **“decentralized,”** ask about voting power, operators, clients, infrastructure, and upgrade control separately. For **“fast,”** ask what workload and which completion boundary were measured. For **“trustless,”** ask what assumptions remain. These questions turn broad labels into claims that can be evaluated.
 
 [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths) · [Research library](https://github.com/onConsensus/website/wiki/Research-Library) · [Home](https://github.com/onConsensus/website/wiki/Home)
+
