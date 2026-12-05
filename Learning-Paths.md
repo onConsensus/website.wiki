@@ -170,6 +170,40 @@ A service promises to keep a value readable across failures, to show users the c
 
 **Checkpoint.** Describe three histories: one that would violate a register’s real-time ordering, one that would violate a session guarantee after a replica switch, and one in which an agreed transaction order still leaves a participant waiting for data.
 
+## Route 16 — From a gradient to private and verifiable inference
+
+Start here if you know what a prediction is and want to see exactly which calculation each technique protects.
+
+1. Take the forward pass and one training step in [Neural networks and gradient descent](https://github.com/onConsensus/website/wiki/Neural-Networks-and-Gradient-Descent). Record the input, weights, output, and measured training target.
+2. In [Federated learning and secure aggregation](https://github.com/onConsensus/website/wiki/Federated-Learning-and-Secure-Aggregation), change the set of participating print shops. Recalculate the update and identify what the coordinator learns. In [Differentially private deep learning](https://github.com/onConsensus/website/wiki/Differentially-Private-Deep-Learning), clip the example gradient and specify whether the protected unit is a trip or a rider.
+3. Follow one scan through [Neural network inference on encrypted data](https://github.com/onConsensus/website/wiki/Neural-Network-Inference-on-Encrypted-Data) and [Zero-knowledge proofs for machine learning](https://github.com/onConsensus/website/wiki/Zero-Knowledge-Proofs-for-Machine-Learning). In one design a party holds a decryption key. In the other a verifier knows a commitment and a statement. For each, list the data the client supplies and the evidence it gets back.
+
+**Checkpoint.** Describe a service whose inputs stay confidential and a service whose inference can be verified. State the extra evidence needed to combine both properties and to assess predictive accuracy.
+
+## Route 17 — Distributed training and agreement on releases
+
+1. Use [Distributed training and AllReduce](https://github.com/onConsensus/website/wiki/Distributed-Training-and-AllReduce) to calculate a gradient when two workers have unequal minibatches. In [Decentralized learning and gossip SGD](https://github.com/onConsensus/website/wiki/Decentralized-Learning-and-Gossip-SGD), follow the same model coordinate over two mixing rounds and measure disagreement separately from prediction error.
+2. Work through [Byzantine-robust learning](https://github.com/onConsensus/website/wiki/Byzantine-Robust-Learning). Change the number of available workers by one. Check the rule’s assumptions and consider whether the less common workshops are well represented in the evaluation data.
+3. In [Consensus for model registries](https://github.com/onConsensus/website/wiki/Consensus-for-Model-Registries), trace two requests to promote different versions from the same starting generation. Compare the committed alias with what the warehouse has actually loaded. Revisit [Raft](https://github.com/onConsensus/website/wiki/Raft) for the replicated-log mechanism.
+
+**Checkpoint.** Hand a reviewer evidence showing how training workers combined their results, which version was approved, and which version served a specific prediction. Describe the failure that each piece could reveal.
+
+## Route 18 — Defensive AI system design
+
+1. Draw the identities and operations in [Threat modeling an AI service](https://github.com/onConsensus/website/wiki/Threat-Modeling-an-AI-Service). Carry a draft through an edit, an approval, and a rollback. Identify the component that is allowed to send it.
+2. In [Model provenance and supply-chain integrity](https://github.com/onConsensus/website/wiki/Model-Provenance-and-Supply-Chain-Integrity), find the evaluated bundle. In [Confidential computing and attested inference](https://github.com/onConsensus/website/wiki/Confidential-Computing-and-Attested-Inference), match the approved workload, model, fresh evidence, and channel key to the client’s intended recipient.
+3. In [Retrieval-augmented generation and access control](https://github.com/onConsensus/website/wiki/Retrieval-Augmented-Generation-and-Access-Control), rank only the documents that an editor is allowed to use. Repeat the exercise after the editor’s role changes and explain how the answer cache should behave.
+
+**Checkpoint.** For each control, name its policy owner, the time of the check, and the component that enforces it. Show which decision must be revisited when a model version or a person’s access changes.
+
+## Route 19 — Researching a security detector
+
+1. Design a paired test in [Reproducible experiments for secure machine learning](https://github.com/onConsensus/website/wiki/Reproducible-Experiments-for-Secure-Machine-Learning). Fix the held-out cases, denominator, model bundle, and metrics before inspecting results. Keep representation differences separate from protected execution costs.
+2. In [Evaluating machine learning for intrusion detection](https://github.com/onConsensus/website/wiki/Evaluating-Machine-Learning-for-Intrusion-Detection), calculate precision and review demand once with common incidents and once with rarer ones. In [Security monitoring for model drift](https://github.com/onConsensus/website/wiki/Security-Monitoring-for-Model-Drift), recompute the combined alert rate after the client mix changes.
+3. Run the six-session Python example in the [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab). Compare one available review slot with three. Then use the larger evidence packet to decide whether the candidate meets the release policy.
+
+**Checkpoint.** Write a one-paragraph decision including the policy, one numerical result, one missing piece of evidence, and the next measurement that would change the decision.
+
 ## A reusable study method
 
 Before reading, write one question. During reading, record each unfamiliar term in the [glossary](https://github.com/onConsensus/website/wiki/Glossary). After reading, close the page and explain the mechanism with a concrete example. Reopen it to check the assumptions you omitted. The questions and answer notes on the protocol pages provide a quick self-check.
