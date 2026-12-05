@@ -1,12 +1,25 @@
 **Understand how distributed systems agree, what their guarantees mean, and where those guarantees stop.**
 
-Welcome to the onConsensus learning wiki. It brings together explanations, worked examples, protocol comparisons, research papers, and practical study exercises. You can start without a distributed-systems background and follow the links into the original literature.
+Welcome to the onConsensus learning wiki. It brings together explanations, worked examples, protocol comparisons, research papers, and practical study exercises. Its AI research and cybersecurity guides apply those ideas to distributed training, private inference, and operating a model-backed service. You can start without a distributed-systems background and follow the links into the original literature.
 
 **Start here:** [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths) · [Consensus fundamentals](https://github.com/onConsensus/website/wiki/Consensus-Fundamentals) · [Glossary](https://github.com/onConsensus/website/wiki/Glossary)
 
+## AI research and cybersecurity
+
+The wiki contains **79 learning and project pages**. Start with the [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab) to make a model-release decision from a signed evaluation, a registry record, and a fixed analyst budget. The lab includes a runnable Python comparison with expected results.
+
+| Question | Read |
+| --- | --- |
+| How does a neural network learn, and how can I design a comparison that another researcher can repeat? | [Neural networks and gradient descent](https://github.com/onConsensus/website/wiki/Neural-Networks-and-Gradient-Descent) · [Reproducible experiments for secure machine learning](https://github.com/onConsensus/website/wiki/Reproducible-Experiments-for-Secure-Machine-Learning) |
+| Can several organisations train together while controlling what individual updates or the published model reveal? | [Federated learning and secure aggregation](https://github.com/onConsensus/website/wiki/Federated-Learning-and-Secure-Aggregation) · [Differentially private deep learning](https://github.com/onConsensus/website/wiki/Differentially-Private-Deep-Learning) |
+| What can a client verify or keep private when another party runs its model? | [Neural network inference on encrypted data](https://github.com/onConsensus/website/wiki/Neural-Network-Inference-on-Encrypted-Data) · [Zero-knowledge proofs for machine learning](https://github.com/onConsensus/website/wiki/Zero-Knowledge-Proofs-for-Machine-Learning) · [Confidential computing and attested inference](https://github.com/onConsensus/website/wiki/Confidential-Computing-and-Attested-Inference) |
+| How do workers exchange gradients, handle disagreement, and approve one model version for deployment? | [Distributed training and AllReduce](https://github.com/onConsensus/website/wiki/Distributed-Training-and-AllReduce) · [Decentralized learning and gossip SGD](https://github.com/onConsensus/website/wiki/Decentralized-Learning-and-Gossip-SGD) · [Byzantine-robust learning](https://github.com/onConsensus/website/wiki/Byzantine-Robust-Learning) · [Consensus for model registries](https://github.com/onConsensus/website/wiki/Consensus-for-Model-Registries) |
+| Which model bundle was tested, and which actions or retrieved documents may the service authorise? | [Threat modeling an AI service](https://github.com/onConsensus/website/wiki/Threat-Modeling-an-AI-Service) · [Model provenance and supply-chain integrity](https://github.com/onConsensus/website/wiki/Model-Provenance-and-Supply-Chain-Integrity) · [Retrieval-augmented generation and access control](https://github.com/onConsensus/website/wiki/Retrieval-Augmented-Generation-and-Access-Control) |
+| Will the detector fit the analyst queue, and what would explain a change in its alert rate? | [Evaluating machine learning for intrusion detection](https://github.com/onConsensus/website/wiki/Evaluating-Machine-Learning-for-Intrusion-Detection) · [Security monitoring for model drift](https://github.com/onConsensus/website/wiki/Security-Monitoring-for-Model-Drift) |
+
 ## Private computation, agreement, and storage
 
-The wiki contains **62 learning and project pages**. Each of these ten guides includes a worked example and an exercise with an answer.
+These ten guides trace the information that a participant, coordinator, or storage client can observe.
 
 | Start with a question | Guides |
 | --- | --- |
