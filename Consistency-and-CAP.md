@@ -62,6 +62,12 @@ Review each endpoint independently. For example, etcd's `serializable` read opti
 
 Record invocation, completion, result, and transaction boundaries when testing. Include overlapping requests and partitioned clients. Use [formal verification and model checking](https://github.com/onConsensus/website/wiki/Formal-Verification-and-Model-Checking) to examine the specification, and [experiments](https://github.com/onConsensus/website/wiki/Experiments-and-Evaluation) to investigate implementations.
 
+## Choose a history to trace
+
+- **One value, two readers.** In [Atomic registers and ABD](https://github.com/onConsensus/website/wiki/Atomic-Registers-and-ABD), a reader first sees a value that has reached only one server. Remove the read’s write-back round and try to put the two completed reads into a legal real-time order.
+- **One editor, two replicas.** In [Causal consistency and session guarantees](https://github.com/onConsensus/website/wiki/Causal-Consistency-and-Session-Guarantees), a phone changes sites before the floor plan arrives. Identify the history the new site must include before it can answer that editor. Then repeat the question for an unrelated visitor.
+- **Two partitions, one booking.** In [Deterministic transaction ordering](https://github.com/onConsensus/website/wiki/Deterministic-Transaction-Ordering), an earlier booking changes what a later customer can be told even though a subsequent cancellation frees the same seat. Compare the final database state with the results returned to each customer.
+
 ## Check your understanding
 
 **Can a linearizable read return an earlier value while a write overlaps it?** Yes, if a legal ordering places that read before the write.
