@@ -1,6 +1,6 @@
 **Pick a question, follow a short sequence, and test your understanding before moving on.**
 
-These routes are a suggested curriculum for the wiki. Reading times are planning estimates; working through papers or exercises will take longer. No prior cryptocurrency knowledge is required for the beginner route.
+These **22 study routes** are a suggested curriculum for the wiki. Reading times are planning estimates; working through papers or exercises will take longer. No prior cryptocurrency knowledge is required for the beginner route.
 
 ## Route 1 — First principles
 
@@ -203,6 +203,39 @@ Start here if you know what a prediction is and want to see exactly which calcul
 3. Run the six-session Python example in the [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab). Compare one available review slot with three. Then use the larger evidence packet to decide whether the candidate meets the release policy.
 
 **Checkpoint.** Write a one-paragraph decision including the policy, one numerical result, one missing piece of evidence, and the next measurement that would change the decision.
+
+## Route 20 — From logs to uncertainty
+
+Start with the information a security detector can observe, then examine what its predictions justify.
+
+1. Use [Data curation and label quality](https://github.com/onConsensus/website/wiki/Data-Curation-and-Label-Quality-for-Security-Research) to distinguish confirmed negatives from uninvestigated sessions. Design a review sample for the missing labels.
+2. Calculate the three attention weights in [Attention and transformers for log analysis](https://github.com/onConsensus/website/wiki/Attention-and-Transformers-for-Log-Analysis). Decide whether your task predicts during a session or reviews it after completion; choose inputs that respect that timing.
+3. Recalculate the two score groups in [Calibration of security models](https://github.com/onConsensus/website/wiki/Calibration-of-Security-Models). Explain how a correct overall average can conceal misleading probabilities.
+4. Construct the label sets in [Conformal prediction and abstention](https://github.com/onConsensus/website/wiki/Conformal-Prediction-and-Abstention). Compare overall coverage, errors among automatically accepted predictions, and review demand.
+
+**Checkpoint.** Write a proposed evaluation with a labeling policy, a time-respecting split, a calibration procedure, and a review budget. State which observations would invalidate the intended deployment claim.
+
+## Route 21 — Privacy and cryptographic evidence
+
+Choose a protocol by the information it protects and the evidence its verifier receives.
+
+1. Follow the private AND function in [Oblivious transfer and garbled circuits](https://github.com/onConsensus/website/wiki/Oblivious-Transfer-and-Garbled-Circuits). Identify what Bob learns from the output. Compare it with the private index and noncollusion assumption in [Private information retrieval](https://github.com/onConsensus/website/wiki/Private-Information-Retrieval).
+2. Use [Key establishment and ML-KEM](https://github.com/onConsensus/website/wiki/Key-Establishment-and-ML-KEM) to count key-distribution and encapsulation traffic. Name the additional protocol decisions needed to authenticate the parties and bind the intended operation.
+3. Check the weighted validator example in [BLS aggregate signatures](https://github.com/onConsensus/website/wiki/BLS-Aggregate-Signatures). Separate signature verification from the committee's approval rule.
+4. Verify the classroom equation in [Verifiable delay functions](https://github.com/onConsensus/website/wiki/Verifiable-Delay-Functions). Explain which additional assumptions would be needed to interpret a valid result as a time delay in a consensus protocol.
+
+**Checkpoint.** Create a table with one row per mechanism: protected information, permitted output, adversary assumption, and a claim the mechanism alone cannot establish.
+
+## Route 22 — Model lifecycle, commitment, and recovery
+
+Follow a training authorization from its resource checks through historical recovery and later removal of data.
+
+1. In [Atomic cross-shard transactions](https://github.com/onConsensus/website/wiki/Atomic-Cross-Shard-Transactions), trace the dataset permit, compute permit, and output authorization. Pause after one shard prepares and explain what the observer can conclude.
+2. In [Deterministic replay and event sourcing](https://github.com/onConsensus/website/wiki/Deterministic-Replay-and-Event-Sourcing), rebuild the review state from a snapshot. Compare replaying a recorded flag with rerunning today's classifier.
+3. Count cumulative retraining work in [Machine unlearning and deletion evidence](https://github.com/onConsensus/website/wiki/Machine-Unlearning-and-Deletion-Evidence). Extend the deletion manifest when the record appears in a second shard.
+4. Connect the replacement model to [Consensus for model registries](https://github.com/onConsensus/website/wiki/Consensus-for-Model-Registries) and [Model provenance](https://github.com/onConsensus/website/wiki/Model-Provenance-and-Supply-Chain-Integrity). Record the approved artifact, the version actually served, and the evidence for retiring its predecessor.
+
+**Checkpoint.** Produce an incident timeline with the transaction outcome, replay position, affected training records, replacement artifact, and serving transition. For each item, state the durable evidence that supports it.
 
 ## A reusable study method
 
