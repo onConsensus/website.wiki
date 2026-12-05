@@ -54,6 +54,18 @@ These are consequences of the example's specification: a proof establishes the e
 - **What does this opening reveal?** Use [Merkle trees and transparency logs](https://github.com/onConsensus/website/wiki/Merkle-Trees-and-Transparency-Logs) to check the position of a manifest in an archive. Then follow [Polynomial commitments and KZG](https://github.com/onConsensus/website/wiki/Polynomial-Commitments-and-KZG) to see how a verifier checks the value of a polynomial at one point.
 - **Which business rule was proved?** In [SNARKs and STARKs](https://github.com/onConsensus/website/wiki/SNARKs-and-STARKs), two batches end with the same stock balance. Only one has enough inventory for every intermediate shipment. Write the missing constraint before checking the solution.
 
+## When the inputs belong to different people
+
+A proof can convince a verifier that a private witness satisfies a relation. A collaboration also requires the parties to decide who can perform the computation when they hold different inputs. Work through three examples according to the output the participants need.
+
+| Desired output | Worked guide |
+| --- | --- |
+| One regional backlog total calculated from private counts held by three cooperatives | [Secure multiparty computation](https://github.com/onConsensus/website/wiki/Secure-Multiparty-Computation) |
+| A weighted score computed by a contractor who can operate on encrypted counts | [Homomorphic encryption](https://github.com/onConsensus/website/wiki/Homomorphic-Encryption) |
+| Shared editions, their count, or a sum over matching catalog records | [Private set intersection](https://github.com/onConsensus/website/wiki/Private-Set-Intersection) |
+
+For each example, list everything a recipient already knows. Combine that information with the authorized output to determine what else the recipient can infer.
+
 ## Check your understanding
 
 - **Does a Merkle proof show that a block is final?** No. It proves inclusion relative to a root; finality requires separate consensus evidence.
