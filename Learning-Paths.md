@@ -1,6 +1,6 @@
 **Pick a question, follow a short sequence, and test your understanding before moving on.**
 
-These **25 study routes** are a suggested curriculum for the wiki. Reading times are planning estimates; working through papers or exercises will take longer. No prior cryptocurrency knowledge is required for the beginner route.
+These **28 study routes** are a suggested curriculum for the wiki. Reading times are planning estimates; working through papers or exercises will take longer. No prior cryptocurrency knowledge is required for the beginner route.
 
 ## Route 1 — First principles
 
@@ -270,8 +270,44 @@ Plan an experiment that connects model design to defensible operational evidence
 
 **Checkpoint.** Write a research brief with an independent test population, a simple baseline, the information available at prediction time, a label-sampling design, an operational outcome, and a stopping rule. Keep the privacy argument and measured prediction performance explicit.
 
+## Route 26 — Governance foundations and collective decisions
+
+Understand how a community defines authority and turns a proposal into a decision.
+
+1. Start with [Governance models and constitutions](https://github.com/onConsensus/website/wiki/Governance-Models-and-Constitutions). Map membership, mandates, review rights, and amendment rules. Explain why technical approval cannot substitute for spending authority.
+2. Trace a proposal through [Proposal lifecycles and decision records](https://github.com/onConsensus/website/wiki/Proposal-Lifecycles-and-Decision-Records). Identify the approved revision, unresolved objections, executable payload, and superseded authorizations.
+3. Reallocate the fictional balances in [Token voting and delegation](https://github.com/onConsensus/website/wiki/Token-Voting-and-Delegation). Distinguish ownership, active delegated weight, snapshot timing, and transitive delegation.
+4. Recalculate the examples in [Quorum rules and voting power](https://github.com/onConsensus/website/wiki/Quorum-Rules-and-Voting-Power). State which abstentions count, which denominator approval uses, and why nominal weight differs from a coalition power index.
+5. Compare preference intensity and resource allocation in [Quadratic voting and public-goods funding](https://github.com/onConsensus/website/wiki/Quadratic-Voting-and-Public-Goods-Funding). Reconcile the finite matching budget and identify the assumptions behind distinct participation.
+
+**Checkpoint.** Write a fictional decision charter and a complete tally specification. Explain who may propose, decide, challenge, execute, and amend the rules. Identify two affected groups whose interests might not be captured by the chosen voting units.
+
+## Route 27 — Treasury, execution, and emergency response
+
+Follow an authorized decision into its operational consequences and possible failure modes.
+
+1. Reconcile the ledger in [Treasury governance and grant accountability](https://github.com/onConsensus/website/wiki/Treasury-Governance-and-Grant-Accountability). Separate commitments, milestone acceptance, payments, and later outcomes.
+2. Build the timing budget in [Timelocks and governance execution](https://github.com/onConsensus/website/wiki/Timelocks-and-Governance-Execution). Include discovery, review, authorization, and transaction inclusion; inspect alternate administrator paths.
+3. Compare token, agenda, custody, and execution authority in [Governance attacks and capture resistance](https://github.com/onConsensus/website/wiki/Governance-Attacks-and-Capture-Resistance). Explain why increasing turnout cannot constrain an unrelated administrator.
+4. Apply [Emergency powers and recovery](https://github.com/onConsensus/website/wiki/Emergency-Powers-and-Recovery). Define the permitted scope, expiration, renewal rule, service state at expiry, and evidence needed for restoration.
+5. Examine [Forks, exit, and dispute resolution](https://github.com/onConsensus/website/wiki/Forks-Exit-and-Dispute-Resolution). Identify the appeal mandate, replay domains, and external assets or services that a state copy cannot duplicate.
+
+**Checkpoint.** Produce an authority map and a tabletop incident timeline. Show which approved action can still execute, who can stop it, and what happens if recovery takes longer than the emergency authorization.
+
+## Route 28 — AI oversight and governance evidence
+
+Connect model research, deployment authority, and evaluation of the decision process.
+
+1. Use [AI governance and model approval](https://github.com/onConsensus/website/wiki/AI-Governance-and-Model-Approval) to define a release decision, its evidence, its owner, and the application behavior it permits. Explain why changing tool access can reopen approval without changing model weights.
+2. Revisit [Consensus for model registries](https://github.com/onConsensus/website/wiki/Consensus-for-Model-Registries) and the [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab). Separate agreement on a recorded model from evidence that deploying it satisfies an operating requirement.
+3. Calculate turnout and concentration in [Measuring governance health](https://github.com/onConsensus/website/wiki/Measuring-Governance-Health). Keep eligible weight, delegated weight, cast weight, holder addresses, and decision-making delegates distinct.
+4. Use [Causal inference for security experiments](https://github.com/onConsensus/website/wiki/Causal-Inference-for-Security-Experiments) when evaluating a process intervention. Specify the proposed outcome, comparison, and alternative explanations before interpreting a before-and-after change.
+
+**Checkpoint.** Prepare a model-approval record and a governance evaluation plan. Include failure conditions, review triggers, unresolved evidence, and a route for affected participants to challenge either the data or the decision.
+
 ## A reusable study method
 
 Before reading, write one question. During reading, record each unfamiliar term in the [glossary](https://github.com/onConsensus/website/wiki/Glossary). After reading, close the page and explain the mechanism with a concrete example. Reopen it to check the assumptions you omitted. The questions and answer notes on the protocol pages provide a quick self-check.
 
 [Return to the wiki home](https://github.com/onConsensus/website/wiki/Home).
+
