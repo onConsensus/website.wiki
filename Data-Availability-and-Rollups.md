@@ -53,6 +53,12 @@ For a hypothetical rollup, trace a 20-unit withdrawal through these questions:
 
 These are evaluation questions, not claims that every rollup has the same exit mechanism. A fast sequencer receipt cannot answer them. Inspect the actual contracts, versioned specifications, and operational permissions of the deployment being evaluated.
 
+## Verify a rollup receipt in three steps
+
+1. **Authenticate the header.** Read [Light clients and verification](https://github.com/onConsensus/website/wiki/Light-Clients-and-Verification) and identify the client’s trust anchor. An inclusion path for a particular header still leaves the client to establish why it accepts that header.
+2. **Check a particular value.** In [Polynomial commitments and KZG](https://github.com/onConsensus/website/wiki/Polynomial-Commitments-and-KZG), a publisher answers a query about one row. Trace how the verifier connects the row, the opening proof, and the commitment to the intended data.
+3. **Ask what data other readers can recover.** [Erasure coding and data availability sampling](https://github.com/onConsensus/website/wiki/Erasure-Coding-and-Data-Availability-Sampling) calculates how often all three sample requests can succeed even when recovery needs more shares than are available. Compare its distinct draws with the independent-sample formula above.
+
 ## Check your understanding
 
 - **Can valid data be unavailable?** Yes. A correctly proven transition does not force anyone to serve its underlying state data.
