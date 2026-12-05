@@ -4,6 +4,32 @@
 [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths)  
 [Glossary](https://github.com/onConsensus/website/wiki/Glossary)
 
+### AI research, learning, and privacy
+
+- [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab)
+- [Neural networks and gradient descent](https://github.com/onConsensus/website/wiki/Neural-Networks-and-Gradient-Descent)
+- [Reproducible experiments for secure machine learning](https://github.com/onConsensus/website/wiki/Reproducible-Experiments-for-Secure-Machine-Learning)
+- [Federated learning and secure aggregation](https://github.com/onConsensus/website/wiki/Federated-Learning-and-Secure-Aggregation)
+- [Differentially private deep learning](https://github.com/onConsensus/website/wiki/Differentially-Private-Deep-Learning)
+- [Neural network inference on encrypted data](https://github.com/onConsensus/website/wiki/Neural-Network-Inference-on-Encrypted-Data)
+- [Zero-knowledge proofs for machine learning](https://github.com/onConsensus/website/wiki/Zero-Knowledge-Proofs-for-Machine-Learning)
+
+### Distributed machine learning
+
+- [Distributed training and AllReduce](https://github.com/onConsensus/website/wiki/Distributed-Training-and-AllReduce)
+- [Decentralized learning and gossip SGD](https://github.com/onConsensus/website/wiki/Decentralized-Learning-and-Gossip-SGD)
+- [Byzantine-robust learning](https://github.com/onConsensus/website/wiki/Byzantine-Robust-Learning)
+- [Consensus for model registries](https://github.com/onConsensus/website/wiki/Consensus-for-Model-Registries)
+
+### AI cybersecurity
+
+- [Threat modeling an AI service](https://github.com/onConsensus/website/wiki/Threat-Modeling-an-AI-Service)
+- [Evaluating machine learning for intrusion detection](https://github.com/onConsensus/website/wiki/Evaluating-Machine-Learning-for-Intrusion-Detection)
+- [Model provenance and supply-chain integrity](https://github.com/onConsensus/website/wiki/Model-Provenance-and-Supply-Chain-Integrity)
+- [Confidential computing and attested inference](https://github.com/onConsensus/website/wiki/Confidential-Computing-and-Attested-Inference)
+- [Security monitoring for model drift](https://github.com/onConsensus/website/wiki/Security-Monitoring-for-Model-Drift)
+- [Retrieval-augmented generation and access control](https://github.com/onConsensus/website/wiki/Retrieval-Augmented-Generation-and-Access-Control)
+
 ### Foundations
 
 - [Consensus fundamentals](https://github.com/onConsensus/website/wiki/Consensus-Fundamentals)
