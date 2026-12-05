@@ -1,6 +1,6 @@
 **Pick a question, follow a short sequence, and test your understanding before moving on.**
 
-These **22 study routes** are a suggested curriculum for the wiki. Reading times are planning estimates; working through papers or exercises will take longer. No prior cryptocurrency knowledge is required for the beginner route.
+These **25 study routes** are a suggested curriculum for the wiki. Reading times are planning estimates; working through papers or exercises will take longer. No prior cryptocurrency knowledge is required for the beginner route.
 
 ## Route 1 — First principles
 
@@ -236,6 +236,39 @@ Follow a training authorization from its resource checks through historical reco
 4. Connect the replacement model to [Consensus for model registries](https://github.com/onConsensus/website/wiki/Consensus-for-Model-Registries) and [Model provenance](https://github.com/onConsensus/website/wiki/Model-Provenance-and-Supply-Chain-Integrity). Record the approved artifact, the version actually served, and the evidence for retiring its predecessor.
 
 **Checkpoint.** Produce an incident timeline with the transaction outcome, replay position, affected training records, replacement artifact, and serving transition. For each item, state the durable evidence that supports it.
+
+## Route 23 — Encryption, passwords, and private tokens
+
+Follow three different interfaces used by a research service: encrypted storage, account authentication, and token-based access.
+
+1. In [Authenticated encryption and nonce management](https://github.com/onConsensus/website/wiki/Authenticated-Encryption-and-Nonce-Management), trace two archive writers and a restored snapshot. State the invariant that must survive retries and recovery, and list the fields authenticated alongside each object.
+2. Follow [Password-authenticated key exchange and OPAQUE](https://github.com/onConsensus/website/wiki/Password-Authenticated-Key-Exchange-and-OPAQUE) through registration and the three authentication messages. Explain why a context mismatch should fail and why the application still needs account-recovery and authorization rules.
+3. Work the RSA arithmetic in [Blind signatures and Privacy Pass](https://github.com/onConsensus/website/wiki/Blind-Signatures-and-Privacy-Pass). Identify what the issuer and verifier can observe. Decide how a service would implement an intended one-redemption policy.
+
+**Checkpoint.** Produce a three-row table covering the protected information, authenticated context, persistent state, and recovery behavior of each interface. Include one case in which cryptography verifies correctly while the application still must reject the request.
+
+## Route 24 — Messages, waits, and bounded resources
+
+Use this route to distinguish dissemination guarantees, progress problems, and the authority to perform a local update.
+
+1. Trace the four participants in [Reliable broadcast and Byzantine dissemination](https://github.com/onConsensus/website/wiki/Reliable-Broadcast-and-Byzantine-Dissemination). Count distinct ECHO and READY senders, including self-messages where the example permits them. Explain why two broadcasts can be delivered in different orders.
+2. Compare the AND and OR cases in [Distributed deadlocks and wait-for graphs](https://github.com/onConsensus/website/wiki/Distributed-Deadlocks-and-Wait-For-Graphs). Reconstruct the causal sequence that creates a phantom cycle when observations are combined incorrectly.
+3. Transfer one right in [Escrow transactions and bounded counters](https://github.com/onConsensus/website/wiki/Escrow-Transactions-and-Bounded-Counters). Account for the interval when the sender has relinquished it but the recipient cannot yet use it. Distinguish repeated state delivery from repeated client admission requests.
+4. Revisit [Atomic cross-shard transactions](https://github.com/onConsensus/website/wiki/Atomic-Cross-Shard-Transactions) when an admission must also consume another resource or create a job record. Identify the boundary of the counter's guarantee.
+
+**Checkpoint.** For each mechanism, describe one safe outcome that leaves work waiting. Identify the exact evidence or authority needed to make further progress.
+
+## Route 25 — Learning representations and testing improvements
+
+Plan an experiment that connects model design to defensible operational evidence.
+
+1. Calculate a neighborhood update in [Graph neural networks for security analysis](https://github.com/onConsensus/website/wiki/Graph-Neural-Networks-for-Security-Analysis) and a loss term in [Contrastive learning for security telemetry](https://github.com/onConsensus/website/wiki/Contrastive-Learning-for-Security-Telemetry). State which edges, events, and transformations your proposed task permits before the prediction deadline.
+2. In [Knowledge distillation and private teacher ensembles](https://github.com/onConsensus/website/wiki/Knowledge-Distillation-and-Private-Teacher-Ensembles), soften a teacher target and examine a separate noisy vote. Identify the transfer inputs, protected unit, and release interface for any privacy claim.
+3. Use [Active learning and human review](https://github.com/onConsensus/website/wiki/Active-Learning-and-Human-Review) to allocate a labeling budget while preserving an independent audit. Recalculate the difference between the reviewed-sample error and the estimated pool error.
+4. In [Causal inference for security experiments](https://github.com/onConsensus/website/wiki/Causal-Inference-for-Security-Experiments), distinguish a detector comparison from a claim that an intervention prevented incidents. Check how the changing population mix affects the worked example.
+5. Use [Sequential testing and alert evaluation](https://github.com/onConsensus/website/wiki/Sequential-Testing-and-Alert-Evaluation) to predeclare the permitted analysis times and error budget. Explain why repeatedly using a fixed-sample threshold changes the evidence.
+
+**Checkpoint.** Write a research brief with an independent test population, a simple baseline, the information available at prediction time, a label-sampling design, an operational outcome, and a stopping rule. Keep the privacy argument and measured prediction performance explicit.
 
 ## A reusable study method
 
