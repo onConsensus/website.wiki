@@ -62,6 +62,12 @@ Record the implementation commit, configuration, hardware, topology, node and fa
 
 At minimum, show throughput and p50/p95/p99 latency against offered load, with the measurement endpoint defined. Compare like-for-like guarantees. Report CPU, memory, disk, and network use when they explain the bottleneck. These are this wiki's proposed reporting conventions, not claims of a standardized benchmark.
 
+## Evaluate a protected ML service
+
+Use [Reproducible experiments for secure machine learning](https://github.com/onConsensus/website/wiki/Reproducible-Experiments-for-Secure-Machine-Learning) to separate the floating-point baseline, a plaintext reference for the encoded model, and the protected implementation. Run all three on the same cases. Record output agreement, task performance, and end-to-end latency separately.
+
+For a detector, also record the unit that receives a label and the analyst’s daily review capacity. The [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab) includes a six-session, runnable comparison at a fixed review budget. [Evaluating machine learning for intrusion detection](https://github.com/onConsensus/website/wiki/Evaluating-Machine-Learning-for-Intrusion-Detection) and [Security monitoring for model drift](https://github.com/onConsensus/website/wiki/Security-Monitoring-for-Model-Drift) show why a change in population or traffic mix can change the apparent result.
+
 ## Reusable result template
 
 ```text
