@@ -4,9 +4,23 @@ Welcome to the onConsensus learning wiki. It brings together explanations, worke
 
 **Start here:** [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths) · [Consensus fundamentals](https://github.com/onConsensus/website/wiki/Consensus-Fundamentals) · [Glossary](https://github.com/onConsensus/website/wiki/Glossary)
 
-## Eight new subjects
+## Cryptography, consensus, and verification
 
-The wiki now contains **38 learning and project pages**. Pick a question to explore. Each guide includes a worked example, an exercise with a solution, and links to the original research.
+The wiki contains **52 learning and project pages**. Pick a question below to find an example you can work through by hand.
+
+| Question | Guides |
+| --- | --- |
+| How do five maintainers create a shared key and authorize a release when only three are available? | [Distributed key generation](https://github.com/onConsensus/website/wiki/Distributed-Key-Generation) · [Threshold signatures and FROST](https://github.com/onConsensus/website/wiki/Threshold-Signatures-and-FROST) |
+| What can a reader verify about a release log, a single value, or a computation whose inputs are private? | [Merkle trees and transparency logs](https://github.com/onConsensus/website/wiki/Merkle-Trees-and-Transparency-Logs) · [Polynomial commitments and KZG](https://github.com/onConsensus/website/wiki/Polynomial-Commitments-and-KZG) · [SNARKs and STARKs](https://github.com/onConsensus/website/wiki/SNARKs-and-STARKs) |
+| How much space would three individual post-quantum signatures add to a checkpoint? | [Post-quantum digital signatures](https://github.com/onConsensus/website/wiki/Digital-Signatures-for-Quantum-Resistance) |
+| What do different quorums establish when a leader changes or a block receives votes? | [Flexible Paxos](https://github.com/onConsensus/website/wiki/Flexible-Paxos) · [HotStuff and quorum certificates](https://github.com/onConsensus/website/wiki/HotStuff-and-Quorum-Certificates) |
+| How can random peer samples or a shared random coin help replicas reach a decision? | [Avalanche and repeated sampling](https://github.com/onConsensus/website/wiki/Avalanche-and-Repeated-Sampling) · [Asynchronous consensus and HoneyBadgerBFT](https://github.com/onConsensus/website/wiki/Asynchronous-Consensus-and-HoneyBadgerBFT) |
+| What does a node learn when it hears an update, receives a few pieces of a block, or verifies a header? | [Gossip and epidemic dissemination](https://github.com/onConsensus/website/wiki/Gossip-and-Epidemic-Dissemination) · [Erasure coding and data availability sampling](https://github.com/onConsensus/website/wiki/Erasure-Coding-and-Data-Availability-Sampling) · [Light clients and verification](https://github.com/onConsensus/website/wiki/Light-Clients-and-Verification) |
+| How can a service replace two of its three voters and preserve an earlier reservation? | [Reconfiguration and joint consensus](https://github.com/onConsensus/website/wiki/Reconfiguration-and-Joint-Consensus) |
+
+## Coordination and replication
+
+These guides trace what happens when replicas work independently, hand off authority, or observe different orders of events.
 
 | If you want to understand… | Start with |
 | --- | --- |
@@ -81,4 +95,4 @@ The wiki complements [onconsensus.com](https://onconsensus.com/), an editorial p
 
 Read the assumptions before comparing protocols. Follow citations when a guarantee matters. Treat worked examples as teaching examples and proposed experiments as plans, unless a page supplies an actual result and its reproducible artifacts.
 
-This wiki was created with AI assistance at the project owner's request on **3 December 2026** and expanded on **4 December 2026**. It is educational documentation without a named human article byline; human editorial sign-off is not asserted. Corrections and improvements are welcome through [repository issues](https://github.com/onConsensus/website/issues). See [Contributing](https://github.com/onConsensus/website/wiki/Contributing) for the distinction between wiki updates and publication articles.
+This wiki was created with AI assistance at the project owner's request on **3 December 2026** and expanded on **4 and 5 December 2026**. It is educational documentation without a named human article byline; human editorial sign-off is not asserted. Corrections and improvements are welcome through [repository issues](https://github.com/onConsensus/website/issues). See [Contributing](https://github.com/onConsensus/website/wiki/Contributing) for the distinction between wiki updates and publication articles.
