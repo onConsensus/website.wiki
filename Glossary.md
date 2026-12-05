@@ -113,6 +113,23 @@ Read [Cryptography and zero knowledge](https://github.com/onConsensus/website/wi
 | **Dataset shift** | A change between the observed or underlying distributions of two populations. Establishing an effect on prediction quality requires additional evidence. | [Security monitoring for model drift](https://github.com/onConsensus/website/wiki/Security-Monitoring-for-Model-Drift) |
 | **Retrieval-augmented generation** | Generation conditioned on retrieved passages. In a service handling protected documents, the system must authorise the source material used for the current request. | [Retrieval-augmented generation and access control](https://github.com/onConsensus/website/wiki/Retrieval-Augmented-Generation-and-Access-Control) |
 
+## Private computation, prediction evidence, and recovery
+
+| Term | Meaning in this wiki | Worked example and sources |
+| --- | --- | --- |
+| **Oblivious transfer** | A selection protocol protecting the receiver's choice and the sender's unselected messages under a specified security definition. | [Guide](https://github.com/onConsensus/website/wiki/Oblivious-Transfer-and-Garbled-Circuits) |
+| **Private information retrieval** | Retrieval that hides the requested database index under stated computational or noncollusion assumptions. | [Guide](https://github.com/onConsensus/website/wiki/Private-Information-Retrieval) |
+| **Verifiable delay function** | A function with an intended sequential evaluation cost, a unique output, and efficient verification under specified assumptions. | [Guide](https://github.com/onConsensus/website/wiki/Verifiable-Delay-Functions) |
+| **Key encapsulation** | Establishment of a shared secret through an encapsulation key, a transmitted ciphertext, and private decapsulation. | [Guide](https://github.com/onConsensus/website/wiki/Key-Establishment-and-ML-KEM) |
+| **Aggregate signature** | A combined signature from independent signing keys, verified using the corresponding keys and messages. | [Guide](https://github.com/onConsensus/website/wiki/BLS-Aggregate-Signatures) |
+| **Calibration** | Agreement between predicted probabilities and outcome frequencies for a defined population and event. | [Guide](https://github.com/onConsensus/website/wiki/Calibration-of-Security-Models) |
+| **Marginal conformal coverage** | A prediction-set coverage probability averaged over calibration data and the next example under the required exchangeability assumptions. | [Guide](https://github.com/onConsensus/website/wiki/Conformal-Prediction-and-Abstention) |
+| **Attention** | A learned weighting of value representations based on query–key compatibility; the weights are internal model quantities. | [Guide](https://github.com/onConsensus/website/wiki/Attention-and-Transformers-for-Log-Analysis) |
+| **Label provenance** | A record of how an outcome label was assigned, using which evidence, version, and observation cutoff. | [Guide](https://github.com/onConsensus/website/wiki/Data-Curation-and-Label-Quality-for-Security-Research) |
+| **Machine unlearning** | Changing a trained model after removing specified training information, evaluated against an explicit retraining reference or removal guarantee. | [Guide](https://github.com/onConsensus/website/wiki/Machine-Unlearning-and-Deletion-Evidence) |
+| **Cross-shard atomic commitment** | A protocol establishing one commit-or-abort outcome across all required transaction participants under its failure assumptions. | [Guide](https://github.com/onConsensus/website/wiki/Atomic-Cross-Shard-Transactions) |
+| **Deterministic replay** | Rebuilding state from a defined initial state, ordered events, and fixed interpretation without silently substituting new external inputs. | [Guide](https://github.com/onConsensus/website/wiki/Deterministic-Replay-and-Event-Sourcing) |
+
 ## Terms that should trigger a follow-up question
 
 When someone says **“secure,”** ask against which adversary. For **“decentralized,”** ask about voting power, operators, clients, infrastructure, and upgrade control separately. For **“fast,”** ask what workload and which completion boundary were measured. For **“trustless,”** ask what assumptions remain. These questions turn broad labels into claims that can be evaluated.
