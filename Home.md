@@ -4,6 +4,18 @@ Welcome to the onConsensus learning wiki. It brings together explanations, worke
 
 **Start here:** [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths) · [Consensus fundamentals](https://github.com/onConsensus/website/wiki/Consensus-Fundamentals) · [Glossary](https://github.com/onConsensus/website/wiki/Glossary)
 
+## Secure protocols and research methods
+
+Twelve new guides connect cryptographic interfaces, distributed coordination, and evidence for AI systems. Each contains a worked example and a solved exercise.
+
+| Question | Read |
+| --- | --- |
+| How should a service encrypt stored objects and establish password-authenticated sessions? | [Authenticated encryption and nonce management](https://github.com/onConsensus/website/wiki/Authenticated-Encryption-and-Nonce-Management) · [Password-authenticated key exchange and OPAQUE](https://github.com/onConsensus/website/wiki/Password-Authenticated-Key-Exchange-and-OPAQUE) |
+| What can a service learn when issuing or redeeming a private authorization token? | [Blind signatures and Privacy Pass](https://github.com/onConsensus/website/wiki/Blind-Signatures-and-Privacy-Pass) |
+| How can participants agree on one sender's payload, detect blocked work, or preserve numeric limits during a partition? | [Reliable broadcast and Byzantine dissemination](https://github.com/onConsensus/website/wiki/Reliable-Broadcast-and-Byzantine-Dissemination) · [Distributed deadlocks and wait-for graphs](https://github.com/onConsensus/website/wiki/Distributed-Deadlocks-and-Wait-For-Graphs) · [Escrow transactions and bounded counters](https://github.com/onConsensus/website/wiki/Escrow-Transactions-and-Bounded-Counters) |
+| How can graphs, unlabeled examples, and teacher models support a security detector? | [Graph neural networks for security analysis](https://github.com/onConsensus/website/wiki/Graph-Neural-Networks-for-Security-Analysis) · [Contrastive learning for security telemetry](https://github.com/onConsensus/website/wiki/Contrastive-Learning-for-Security-Telemetry) · [Knowledge distillation and private teacher ensembles](https://github.com/onConsensus/website/wiki/Knowledge-Distillation-and-Private-Teacher-Ensembles) |
+| Which labels should people review, did an intervention help, and when may an experiment stop? | [Active learning and human review](https://github.com/onConsensus/website/wiki/Active-Learning-and-Human-Review) · [Causal inference for security experiments](https://github.com/onConsensus/website/wiki/Causal-Inference-for-Security-Experiments) · [Sequential testing and alert evaluation](https://github.com/onConsensus/website/wiki/Sequential-Testing-and-Alert-Evaluation) |
+
 ## Privacy, model confidence, and distributed decisions
 
 These twelve guides extend the research material with worked calculations and solved exercises.
@@ -19,7 +31,7 @@ These twelve guides extend the research material with worked calculations and so
 
 ## AI research and cybersecurity
 
-The wiki contains **91 learning and project pages**. Start with the [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab) to make a model-release decision from a signed evaluation, a registry record, and a fixed analyst budget. The lab includes a runnable Python comparison with expected results.
+The wiki contains **103 learning and project pages**. Start with the [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab) to make a model-release decision from a signed evaluation, a registry record, and a fixed analyst budget. The lab includes a runnable Python comparison with expected results.
 
 | Question | Read |
 | --- | --- |
