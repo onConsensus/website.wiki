@@ -48,6 +48,12 @@ Now inspect three possible mistakes:
 
 These are consequences of the example's specification: a proof establishes the encoded relation, including its omissions. Even a correct proof cannot select between two conflicting spends. Consensus must order them, and state-transition rules must reject the second. Public inputs, timing, and network metadata may still reveal information.
 
+## Match a proof to a question
+
+- **Who approved these bytes?** Trace the creation of a group key in [Distributed key generation](https://github.com/onConsensus/website/wiki/Distributed-Key-Generation) and the actual two-round signing session in [Threshold signatures and FROST](https://github.com/onConsensus/website/wiki/Threshold-Signatures-and-FROST). For individual signatures designed for quantum resistance, compare public-key and certificate sizes in [Post-quantum digital signatures](https://github.com/onConsensus/website/wiki/Digital-Signatures-for-Quantum-Resistance).
+- **What does this opening reveal?** Use [Merkle trees and transparency logs](https://github.com/onConsensus/website/wiki/Merkle-Trees-and-Transparency-Logs) to check the position of a manifest in an archive. Then follow [Polynomial commitments and KZG](https://github.com/onConsensus/website/wiki/Polynomial-Commitments-and-KZG) to see how a verifier checks the value of a polynomial at one point.
+- **Which business rule was proved?** In [SNARKs and STARKs](https://github.com/onConsensus/website/wiki/SNARKs-and-STARKs), two batches end with the same stock balance. Only one has enough inventory for every intermediate shipment. Write the missing constraint before checking the solution.
+
 ## Check your understanding
 
 - **Does a Merkle proof show that a block is final?** No. It proves inclusion relative to a root; finality requires separate consensus evidence.
