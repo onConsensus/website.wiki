@@ -1,6 +1,6 @@
-This is an annotated library of **95 primary sources** including original papers, protocol specifications, standards, and first-party engineering accounts. Read it alongside the wiki explanations, then return to the original model before making a technical claim. Entries 27–58 accompany the guides, case studies, and exercises. Entries 59–76 cover coordination, recovery, message ordering, and validator participation. Entries 77–95 accompany the guides to cryptographic proofs, additional consensus algorithms, data availability, and changing membership.
+This is an annotated library of **110 primary sources** including original papers, protocol specifications, standards, and first-party engineering accounts. Read it alongside the wiki explanations, then return to the original model before making a technical claim. Entries 27–58 accompany the guides, case studies, and exercises. Entries 59–76 cover coordination, recovery, message ordering, and validator participation. Entries 77–95 accompany the guides to cryptographic proofs, additional consensus algorithms, data availability, and changing membership. Entries 96–110 cover private computation, randomized agreement, registers, sessions, and transaction ordering. The original PBFT paper is entry 10.
 
-**Suggested order:** [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths). A paper's publication year, an implementation's version, and a living document's retrieval date answer different questions. Living documents below were checked on **3 December 2026**.
+**Suggested order:** [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths). A paper's publication year, an implementation's version, and a living document's retrieval date answer different questions. The original living documents were checked on **3 December 2026**. Later entries give their own review dates where applicable.
 
 ## How to read a research result
 
@@ -175,6 +175,36 @@ Read these alongside [Consensus case studies](https://github.com/onConsensus/web
 | **93. [SWIM: Scalable Weakly-consistent Infection-style Process Group Membership Protocol](https://research.google/pubs/swim-scalable-weakly-consistent-infection-style-process-group-membership-protocol/)** — Abhinandan Das, Indranil Gupta, and Ashish Motivala, DSN 2002. | Randomized probing, suspicion, and dissemination of membership changes. | A suspicion can travel farther than the original observation. Identify the authority that can change a consensus voter set. |
 | **94. [A Tendermint Light Client](https://arxiv.org/abs/2010.07031v2)** — Sean Braithwaite and coauthors, version 2, 2020. | Verification from a recent trusted header across changes in validator weights. | Use the target set for the target commit and the trusted set for the overlap test. |
 | **95. [Reconfiguring a State Machine](https://lamport.org/pubs/reconfiguration-tutorial.pdf)** — Leslie Lamport, Dahlia Malkhi, and Lidong Zhou, SIGACT News 2010. | Ways to transfer authority and history between configurations. | Define when the old and new configurations become effective. For the specific Raft joint rule, see entry 7. |
+
+## Privacy-preserving computation
+
+| Source | What to read it for | Prerequisite and caution |
+| --- | --- | --- |
+| **96. [How to Share a Secret](https://dspace.mit.edu/entities/publication/91c51bfc-5678-409c-80c5-44ce8fcdbadf)** — Adi Shamir, 1979. | Polynomial shares, reconstruction, and what fewer than the threshold can learn. | In the backlog example, distinguish each server’s individual input shares from its column sum. |
+| **97. [Completeness Theorems for Non-Cryptographic Fault-Tolerant Distributed Computation](https://doi.org/10.1145/62212.62213)** — Michael Ben-Or, Shafi Goldwasser, and Avi Wigderson, STOC 1988. | General secure computation from distributed inputs under explicit fault assumptions. | Keep passive observation and active deviation separate when quoting resilience bounds. |
+| **98. [Public-Key Cryptosystems Based on Composite Degree Residuosity Classes](https://www.cs.tau.ac.il/~fiat/crypt07/papers/Pai99pai.pdf)** — Pascal Paillier, EUROCRYPT 1999. | Additive homomorphism and its use with public scalar weights. | Compute the maximum intended plaintext score before interpreting modular arithmetic as an ordinary integer. |
+| **99. [Fully Homomorphic Encryption Using Ideal Lattices](https://research.ibm.com/publications/fully-homomorphic-encryption-using-ideal-lattices)** — Craig Gentry, STOC 2009. | Bootstrapping and evaluation of general circuits over encrypted data. | Identify the circuit and its depth before drawing conclusions about a particular workload. |
+| **100. [Efficient Private Matching and Set Intersection](https://www.pinkas.net/PAPERS/FNP04.pdf)** — Michael Freedman, Kobbi Nissim, and Benny Pinkas, EUROCRYPT 2004. | Private matching using a polynomial with roots at encoded identifiers. | Specify the receiver, representation of identifiers, and security model. |
+| **101. [Private Intersection-Sum Protocols with Applications to Attributing Aggregate Ad Conversions](https://research.google/pubs/private-intersection-sum-protocols-with-applications-to-attributing-aggregate-ad-conversions/)** — Mihaela Ion and coauthors, IEEE EuroS&P 2020. | Computing an aggregate over matching identifiers held by two parties. | Work out what the recipient learns from the count and sum together. |
+
+## Fast rounds, private coins, and public randomness
+
+| Source | What to read it for | Prerequisite and caution |
+| --- | --- | --- |
+| **102. [Fast Paxos](https://www.microsoft.com/en-us/research/publication/fast-paxos/)** — Leslie Lamport, Distributed Computing, 2006. | Direct proposals and the recovery evidence needed after conflicting fast-round votes. | Enumerate the unreported votes before accepting a candidate in a later round. |
+| **103. [Another Advantage of Free Choice: Completely Asynchronous Agreement Protocols](https://doi.org/10.1145/800221.806707)** — Michael Ben-Or, PODC 1983. | Binary agreement using private random choices. | Track the crash and Byzantine variants separately. They have different replica and message thresholds. |
+| **104. [The correctness proof of Ben-Or’s randomized consensus algorithm](https://cs.nyu.edu/~apanda/classes/sp26/papers/aguilera-toueg10.pdf)** — Marcos K. Aguilera and Sam Toueg, Distributed Computing, 2012. | A proof of the crash-tolerant algorithm with a strong adversary. | Check when a process flips a coin relative to the messages other processes have observed. |
+| **105. [Random Oracles in Constantinople: Practical Asynchronous Byzantine Agreement Using Cryptography](https://research.ibm.com/publications/random-oracles-in-constantinople-practical-asynchronous-byzantine-agreement-using-cryptography)** — Christian Cachin, Klaus Kursawe, and Victor Shoup, Journal of Cryptology, 2005. | Threshold coins inside asynchronous Byzantine agreement. | Identify when unpredictability is required and which setup the construction assumes. |
+| **106. [drand Protocol Specification](https://docs.drand.love/docs/specification/)** — drand project, living specification checked 5 December 2026. | Round verification, threshold signatures, and chained and unchained beacons. | Pin the beacon, round, and interpretation rule before using a value for a public selection. |
+
+## Registers, sessions, and transaction ordering
+
+| Source | What to read it for | Prerequisite and caution |
+| --- | --- | --- |
+| **107. [Sharing Memory Robustly in Message-Passing Systems](https://groups.csail.mit.edu/tds/papers/Attiya/JACM95.pdf)** — Hagit Attiya, Amotz Bar-Noy, and Danny Dolev, Journal of the ACM, 1995. | Emulating shared memory in an asynchronous message-passing system. | In the single-writer example, follow both rounds of a read and identify where quorum overlap is used. |
+| **108. [Session Guarantees for Weakly Consistent Replicated Data](https://www.cs.utexas.edu/~dahlin/Classes/GradOS/papers/SessionGuaranteesPDIS.pdf)** — Douglas Terry and coauthors, PDIS 1994. | Four independent promises for a client’s sequence of operations. | For each promise, write down which previous reads or writes constrain its next site. |
+| **109. [Don’t Settle for Eventual: Scalable Causal Consistency for Wide-Area Storage with COPS](https://doi.org/10.1145/2043556.2043593)** — Wyatt Lloyd, Michael J. Freedman, Michael Kaminsky, and David G. Andersen, SOSP 2011. | Checking cross-key dependencies before making a version visible at another site. | Keep the visibility of an individual version separate from a consistent multi-key read. |
+| **110. [Calvin: Fast Distributed Transactions for Partitioned Database Systems](https://dsf.berkeley.edu/cs286/papers/calvin-sigmod2012.pdf)** — Alexander Thomson and coauthors, SIGMOD 2012. | Deterministic scheduling of ordered transaction inputs across partitions. | Trace the read/write set and remote data dependencies for a transaction that touches two partitions. |
 
 ## Turn reading into a useful contribution
 
