@@ -4,9 +4,22 @@ Welcome to the onConsensus learning wiki. It brings together explanations, worke
 
 **Start here:** [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths) · [Consensus fundamentals](https://github.com/onConsensus/website/wiki/Consensus-Fundamentals) · [Glossary](https://github.com/onConsensus/website/wiki/Glossary)
 
+## Privacy, model confidence, and distributed decisions
+
+These twelve guides extend the research material with worked calculations and solved exercises.
+
+| Question | Read |
+| --- | --- |
+| When does a score support a probability claim, and when should a service ask for review? | [Calibration of security models](https://github.com/onConsensus/website/wiki/Calibration-of-Security-Models) · [Conformal prediction and abstention](https://github.com/onConsensus/website/wiki/Conformal-Prediction-and-Abstention) |
+| How do transformers use log sequences, and where do trustworthy labels come from? | [Attention and transformers for log analysis](https://github.com/onConsensus/website/wiki/Attention-and-Transformers-for-Log-Analysis) · [Data curation and label quality](https://github.com/onConsensus/website/wiki/Data-Curation-and-Label-Quality-for-Security-Research) |
+| What evidence supports a claim that training information was removed? | [Machine unlearning and deletion evidence](https://github.com/onConsensus/website/wiki/Machine-Unlearning-and-Deletion-Evidence) |
+| How can parties compute on private choices or hide which database record they retrieve? | [Oblivious transfer and garbled circuits](https://github.com/onConsensus/website/wiki/Oblivious-Transfer-and-Garbled-Circuits) · [Private information retrieval](https://github.com/onConsensus/website/wiki/Private-Information-Retrieval) |
+| How do key establishment, aggregate signatures, and verifiable delay serve different protocol needs? | [Key establishment and ML-KEM](https://github.com/onConsensus/website/wiki/Key-Establishment-and-ML-KEM) · [BLS aggregate signatures](https://github.com/onConsensus/website/wiki/BLS-Aggregate-Signatures) · [Verifiable delay functions](https://github.com/onConsensus/website/wiki/Verifiable-Delay-Functions) |
+| How do several shards settle a transaction, and how can a service recover its recorded decisions? | [Atomic cross-shard transactions](https://github.com/onConsensus/website/wiki/Atomic-Cross-Shard-Transactions) · [Deterministic replay and event sourcing](https://github.com/onConsensus/website/wiki/Deterministic-Replay-and-Event-Sourcing) |
+
 ## AI research and cybersecurity
 
-The wiki contains **79 learning and project pages**. Start with the [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab) to make a model-release decision from a signed evaluation, a registry record, and a fixed analyst budget. The lab includes a runnable Python comparison with expected results.
+The wiki contains **91 learning and project pages**. Start with the [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab) to make a model-release decision from a signed evaluation, a registry record, and a fixed analyst budget. The lab includes a runnable Python comparison with expected results.
 
 | Question | Read |
 | --- | --- |
@@ -119,4 +132,4 @@ The wiki complements [onconsensus.com](https://onconsensus.com/), an editorial p
 
 Read the assumptions before comparing protocols. Follow citations when a guarantee matters. Treat worked examples as teaching examples and proposed experiments as plans, unless a page supplies an actual result and its reproducible artifacts.
 
-This wiki was created with AI assistance at the project owner's request on **3 December 2026** and expanded on **4 and 5 December 2026**. It is educational documentation without a named human article byline; human editorial sign-off is not asserted. Corrections and improvements are welcome through [repository issues](https://github.com/onConsensus/website/issues). See [Contributing](https://github.com/onConsensus/website/wiki/Contributing) for the distinction between wiki updates and publication articles.
+This wiki was created with AI assistance at the project owner's request on **3 December 2026** and expanded on **4–6 December 2026**. It is educational documentation without a named human article byline; human editorial sign-off is not asserted. Corrections and improvements are welcome through [repository issues](https://github.com/onConsensus/website/issues). See [Contributing](https://github.com/onConsensus/website/wiki/Contributing) for the distinction between wiki updates and publication articles.
