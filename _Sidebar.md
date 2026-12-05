@@ -4,6 +4,22 @@
 [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths)  
 [Glossary](https://github.com/onConsensus/website/wiki/Glossary)
 
+### Governance and accountability
+
+- [Governance and upgrades](https://github.com/onConsensus/website/wiki/Governance-and-Upgrades)
+- [Governance models and constitutions](https://github.com/onConsensus/website/wiki/Governance-Models-and-Constitutions)
+- [Proposal lifecycles and decision records](https://github.com/onConsensus/website/wiki/Proposal-Lifecycles-and-Decision-Records)
+- [Token voting and delegation](https://github.com/onConsensus/website/wiki/Token-Voting-and-Delegation)
+- [Quorum rules and voting power](https://github.com/onConsensus/website/wiki/Quorum-Rules-and-Voting-Power)
+- [Quadratic voting and public-goods funding](https://github.com/onConsensus/website/wiki/Quadratic-Voting-and-Public-Goods-Funding)
+- [Treasury governance and grant accountability](https://github.com/onConsensus/website/wiki/Treasury-Governance-and-Grant-Accountability)
+- [Timelocks and governance execution](https://github.com/onConsensus/website/wiki/Timelocks-and-Governance-Execution)
+- [Emergency powers and recovery](https://github.com/onConsensus/website/wiki/Emergency-Powers-and-Recovery)
+- [Governance attacks and capture resistance](https://github.com/onConsensus/website/wiki/Governance-Attacks-and-Capture-Resistance)
+- [Forks, exit, and dispute resolution](https://github.com/onConsensus/website/wiki/Forks-Exit-and-Dispute-Resolution)
+- [AI governance and model approval](https://github.com/onConsensus/website/wiki/AI-Governance-and-Model-Approval)
+- [Measuring governance health](https://github.com/onConsensus/website/wiki/Measuring-Governance-Health)
+
 ### AI research, learning, and privacy
 
 - [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab)
@@ -133,7 +149,6 @@
 
 - [Cryptography and zero knowledge](https://github.com/onConsensus/website/wiki/Cryptography-and-Zero-Knowledge)
 - [Data availability and rollups](https://github.com/onConsensus/website/wiki/Data-Availability-and-Rollups)
-- [Governance and upgrades](https://github.com/onConsensus/website/wiki/Governance-and-Upgrades)
 
 - [Atomic cross-shard transactions](https://github.com/onConsensus/website/wiki/Atomic-Cross-Shard-Transactions)
 - [Deterministic replay and event sourcing](https://github.com/onConsensus/website/wiki/Deterministic-Replay-and-Event-Sourcing)
@@ -155,3 +170,4 @@
 - [Report a correction](https://github.com/onConsensus/website/issues)
 
 [Read onconsensus.com](https://onconsensus.com/)
+
