@@ -104,6 +104,41 @@ Start with [Fault models and quorums](https://github.com/onConsensus/website/wik
 
 **Checkpoint.** Explain why an unavailable validator’s identity matters in the slice example and why an expected committee size does not tell an observer how many votes arrived in a particular round.
 
+## Route 10 — From a shared key to a verifiable release
+
+Imagine three maintainers must approve a software release and a new user wants to check the download.
+
+1. Generate a two-of-three example key on paper with [Distributed key generation](https://github.com/onConsensus/website/wiki/Distributed-Key-Generation). Change one contributor’s status and check whether the recipients still hold points on the same polynomial.
+2. Follow the interrupted session in [Threshold signatures and FROST](https://github.com/onConsensus/website/wiki/Threshold-Signatures-and-FROST). List the exact release bytes covered by the completed signature. Then use [Merkle trees and transparency logs](https://github.com/onConsensus/website/wiki/Merkle-Trees-and-Transparency-Logs) to show where its manifest appears in a growing archive.
+3. Use [Polynomial commitments and KZG](https://github.com/onConsensus/website/wiki/Polynomial-Commitments-and-KZG) to open one table entry. In [SNARKs and STARKs](https://github.com/onConsensus/website/wiki/SNARKs-and-STARKs), write down what the warehouse verifier must check about every intermediate balance. Consider which proof you would want for each of those two jobs.
+4. Use [Post-quantum digital signatures](https://github.com/onConsensus/website/wiki/Digital-Signatures-for-Quantum-Resistance) to calculate the size of a checkpoint containing three signatures. Count the participating identities when one maintainer signs with two different keys.
+
+**Checkpoint.** Give a new user the evidence needed to answer three questions independently. Who could authorize these bytes? Was the manifest added without rewriting the archive? What does a proof about a calculation reveal about its private inputs?
+
+## Route 11 — How four algorithms reach a decision
+
+Start with [Fault models and quorums](https://github.com/onConsensus/website/wiki/Fault-Models-and-Quorums). For each protocol, write the earliest event that lets a participant act on a decision and the assumption it needs to keep going.
+
+| Read | Try this |
+| --- | --- |
+| [Flexible Paxos](https://github.com/onConsensus/website/wiki/Flexible-Paxos) | Remove three of five acceptors. Compare the existing leader’s ability to write with a new leader’s ability to take over. |
+| [HotStuff and quorum certificates](https://github.com/onConsensus/website/wiki/HotStuff-and-Quorum-Certificates) | Mark what a prepare certificate proves. Follow the certified parent links in the chained version and identify which ancestor can be committed. |
+| [Avalanche and repeated sampling](https://github.com/onConsensus/website/wiki/Avalanche-and-Repeated-Sampling) | Change one poll in the five-poll example. Recompute the validator’s local streak and say what a remote observer knows. |
+| [Asynchronous consensus and HoneyBadgerBFT](https://github.com/onConsensus/website/wiki/Asynchronous-Consensus-and-HoneyBadgerBFT) | Give two archives different first arrivals. Trace how they still print the same receipt IDs in the same order. |
+
+**Checkpoint.** Compare two algorithms of your choice. Name the fault model, what information participants exchange, how they know they can decide, and what could delay progress. Attach a concrete observation from each worked example.
+
+## Route 12 — What a light client can establish
+
+A client receives a payment receipt, some block data, and a header from a peer. Follow the evidence back to something the client already trusts.
+
+1. Trace a directory revision through [Gossip and epidemic dissemination](https://github.com/onConsensus/website/wiki/Gossip-and-Epidemic-Dissemination). Count distinct recipients and identify which acknowledgments you would need to establish a particular peer received it.
+2. Draw three distinct positions in [Erasure coding and data availability sampling](https://github.com/onConsensus/website/wiki/Erasure-Coding-and-Data-Availability-Sampling). Explain what three successes mean under the fixed-withholding example, and which assumptions that calculation needs.
+3. Use [Light clients and verification](https://github.com/onConsensus/website/wiki/Light-Clients-and-Verification) to verify the two voting-power tallies in the Tendermint example. Then explain what cumulative work contributes to the Bitcoin example.
+4. Follow a separate membership transition in [Reconfiguration and joint consensus](https://github.com/onConsensus/website/wiki/Reconfiguration-and-Joint-Consensus). Enumerate a set of responders that forms a majority of five machines but fails the joint rule.
+
+**Checkpoint.** Record what supports each claim in the receipt. Distinguish inclusion in a block, acceptance of the header, and the ability to reconstruct the data. Identify which pieces remain unknown when a peer supplies only a valid Merkle path.
+
 ## A reusable study method
 
 Before reading, write one question. During reading, record each unfamiliar term in the [glossary](https://github.com/onConsensus/website/wiki/Glossary). After reading, close the page and explain the mechanism with a concrete example. Reopen it to check the assumptions you omitted. The questions and answer notes on the protocol pages provide a quick self-check.
