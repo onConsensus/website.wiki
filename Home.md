@@ -1,8 +1,21 @@
 **Understand how distributed systems agree, what their guarantees mean, and where those guarantees stop.**
 
-Welcome to the onConsensus learning wiki. It brings together explanations, worked examples, protocol comparisons, research papers, and practical study exercises. Its AI research and cybersecurity guides apply those ideas to distributed training, private inference, and operating a model-backed service. You can start without a distributed-systems background and follow the links into the original literature.
+Welcome to the onConsensus learning wiki. It brings together explanations, worked examples, protocol comparisons, research papers, and practical study exercises. Its AI research and cybersecurity guides apply those ideas to distributed training, private inference, and operating a model-backed service. Its governance guides examine participation, decision rights, execution authority, and accountability. You can start without a distributed-systems background and follow the links into the original literature.
 
 **Start here:** [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths) · [Consensus fundamentals](https://github.com/onConsensus/website/wiki/Consensus-Fundamentals) · [Glossary](https://github.com/onConsensus/website/wiki/Glossary)
+
+## Governance, institutions, and accountability
+
+Twelve guides develop the community decisions around protocols, shared resources, and AI services. They include original worked examples, solved exercises, and primary sources. Begin with [Governance and upgrades](https://github.com/onConsensus/website/wiki/Governance-and-Upgrades) for the relationship between social authority and protocol agreement. The examples are teaching designs, not adopted onConsensus policies.
+
+| Question | Read |
+| --- | --- |
+| Who may decide, and how does a proposal become an accountable decision? | [Governance models and constitutions](https://github.com/onConsensus/website/wiki/Governance-Models-and-Constitutions) · [Proposal lifecycles and decision records](https://github.com/onConsensus/website/wiki/Proposal-Lifecycles-and-Decision-Records) |
+| How do delegation, abstentions, quorum, and approval interact? | [Token voting and delegation](https://github.com/onConsensus/website/wiki/Token-Voting-and-Delegation) · [Quorum rules and voting power](https://github.com/onConsensus/website/wiki/Quorum-Rules-and-Voting-Power) |
+| How can a community allocate shared funds and verify grant delivery? | [Quadratic voting and public-goods funding](https://github.com/onConsensus/website/wiki/Quadratic-Voting-and-Public-Goods-Funding) · [Treasury governance and grant accountability](https://github.com/onConsensus/website/wiki/Treasury-Governance-and-Grant-Accountability) |
+| Which powers delay, execute, or suspend a change? | [Timelocks and governance execution](https://github.com/onConsensus/website/wiki/Timelocks-and-Governance-Execution) · [Emergency powers and recovery](https://github.com/onConsensus/website/wiki/Emergency-Powers-and-Recovery) |
+| How can authority be captured, and what options exist when participants disagree? | [Governance attacks and capture resistance](https://github.com/onConsensus/website/wiki/Governance-Attacks-and-Capture-Resistance) · [Forks, exit, and dispute resolution](https://github.com/onConsensus/website/wiki/Forks-Exit-and-Dispute-Resolution) |
+| Who approves an AI service, and how should governance outcomes be evaluated? | [AI governance and model approval](https://github.com/onConsensus/website/wiki/AI-Governance-and-Model-Approval) · [Measuring governance health](https://github.com/onConsensus/website/wiki/Measuring-Governance-Health) |
 
 ## Secure protocols and research methods
 
@@ -31,7 +44,7 @@ These twelve guides extend the research material with worked calculations and so
 
 ## AI research and cybersecurity
 
-The wiki contains **103 learning and project pages**. Start with the [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab) to make a model-release decision from a signed evaluation, a registry record, and a fixed analyst budget. The lab includes a runnable Python comparison with expected results.
+The wiki contains **115 learning and project pages**. Start with the [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab) to make a model-release decision from a signed evaluation, a registry record, and a fixed analyst budget. The lab includes a runnable Python comparison with expected results.
 
 | Question | Read |
 | --- | --- |
@@ -145,3 +158,4 @@ The wiki complements [onconsensus.com](https://onconsensus.com/), an editorial p
 Read the assumptions before comparing protocols. Follow citations when a guarantee matters. Treat worked examples as teaching examples and proposed experiments as plans, unless a page supplies an actual result and its reproducible artifacts.
 
 This wiki was created with AI assistance at the project owner's request on **3 December 2026** and expanded on **4–6 December 2026**. It is educational documentation without a named human article byline; human editorial sign-off is not asserted. Corrections and improvements are welcome through [repository issues](https://github.com/onConsensus/website/issues). See [Contributing](https://github.com/onConsensus/website/wiki/Contributing) for the distinction between wiki updates and publication articles.
+
