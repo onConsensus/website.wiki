@@ -69,6 +69,12 @@ Three research examples reveal assumptions that a quorum formula alone omits:
 
 **Returning nodes:** Ethereum's weak-subjectivity documentation explains why a new or long-offline node needs a recent trusted checkpoint to distinguish the intended history. The source of that checkpoint belongs in the recovery trust model. [Ethereum documentation](https://ethereum.org/developers/docs/consensus-mechanisms/pos/weak-subjectivity/), reviewed 3 December 2026.
 
+## Apply the model to an AI deployment
+
+An ML release may involve several different authorities. Training workers submit updates, a registry orders promotions, an evaluator signs test results, and a serving process loads an artifact. Trace a promotion in [Consensus for model registries](https://github.com/onConsensus/website/wiki/Consensus-for-Model-Registries) and match its approved digest to the evidence in [Model provenance and supply-chain integrity](https://github.com/onConsensus/website/wiki/Model-Provenance-and-Supply-Chain-Integrity). Use [Byzantine-robust learning](https://github.com/onConsensus/website/wiki/Byzantine-Robust-Learning) to examine what the gradient aggregation rule assumes about faults and variability in honest workers’ data.
+
+For a service that reads protected records or can take an external action, follow one request in [Threat modeling an AI service](https://github.com/onConsensus/website/wiki/Threat-Modeling-an-AI-Service). Identify the identity and policy at each boundary. [Confidential computing and attested inference](https://github.com/onConsensus/website/wiki/Confidential-Computing-and-Attested-Inference) and [Retrieval-augmented generation and access control](https://github.com/onConsensus/website/wiki/Retrieval-Augmented-Generation-and-Access-Control) give examples of two decisions with different evidence — whether to release a private input to a workload, and whether an editor may read a source document.
+
 ## Check your understanding
 
 **Does a valid signature prove that a message follows the protocol?** It authenticates the signer under the cryptographic assumptions; the protocol must still validate the message and its context.
