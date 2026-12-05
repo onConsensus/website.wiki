@@ -4,9 +4,20 @@ Welcome to the onConsensus learning wiki. It brings together explanations, worke
 
 **Start here:** [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths) · [Consensus fundamentals](https://github.com/onConsensus/website/wiki/Consensus-Fundamentals) · [Glossary](https://github.com/onConsensus/website/wiki/Glossary)
 
-## Cryptography, consensus, and verification
+## Private computation, agreement, and storage
 
-The wiki contains **52 learning and project pages**. Pick a question below to find an example you can work through by hand.
+The wiki contains **62 learning and project pages**. Each of these ten guides includes a worked example and an exercise with an answer.
+
+| Start with a question | Guides |
+| --- | --- |
+| Can three cooperatives total their backlogs without sharing individual counts? Can a contractor calculate a score on encrypted inputs? | [Secure multiparty computation](https://github.com/onConsensus/website/wiki/Secure-Multiparty-Computation) · [Homomorphic encryption](https://github.com/onConsensus/website/wiki/Homomorphic-Encryption) |
+| How can two libraries find the editions they share, or reveal just the number of matches? | [Private set intersection](https://github.com/onConsensus/website/wiki/Private-Set-Intersection) |
+| When do participants need their own coin tosses, a common coin, or a publicly verifiable draw? | [Ben-Or’s randomized consensus](https://github.com/onConsensus/website/wiki/Randomized-Consensus-with-Private-Coins) · [Common coins and randomness beacons](https://github.com/onConsensus/website/wiki/Common-Coins-and-Randomness-Beacons) |
+| What can a new coordinator infer from missing votes? Which replies let a client accept a reservation? | [Fast Paxos](https://github.com/onConsensus/website/wiki/Fast-Paxos) · [Practical Byzantine Fault Tolerance (PBFT)](https://github.com/onConsensus/website/wiki/Practical-Byzantine-Fault-Tolerance) |
+| Why would a read write data back? What should a reader see after switching replicas? | [Atomic registers and ABD](https://github.com/onConsensus/website/wiki/Atomic-Registers-and-ABD) · [Causal consistency and session guarantees](https://github.com/onConsensus/website/wiki/Causal-Consistency-and-Session-Guarantees) |
+| How can two database partitions agree which customer gets the last seat? | [Deterministic transaction ordering](https://github.com/onConsensus/website/wiki/Deterministic-Transaction-Ordering) |
+
+## Cryptography, consensus, and verification
 
 | Question | Guides |
 | --- | --- |
