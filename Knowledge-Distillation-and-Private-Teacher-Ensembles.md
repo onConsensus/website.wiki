@@ -10,15 +10,17 @@ In an invented two-class example, take teacher logits `[ln(4), 0]`. At temperatu
 
 ## Add a defined privacy mechanism
 
-Private Aggregation of Teacher Ensembles, or PATE, trains teachers on disjoint partitions of sensitive data. The student receives labels chosen through a noisy aggregation mechanism applied to teacher votes. Individual teachers and their raw votes remain private. The original paper analyzes differential privacy for this release process, allowing the trained student to be shared under the resulting guarantee. [Papernot and colleagues, ICLR 2017](https://arxiv.org/abs/1610.05755)
+Private Aggregation of Teacher Ensembles (PATE) trains teachers on disjoint private datasets. An analyzed noisy-vote mechanism supplies student labels; teachers and raw votes stay private. The privacy bound covers the specified release interface. [Papernot and colleagues, ICLR 2017](https://arxiv.org/abs/1610.05755)
 
 For a second teaching example, ten teachers cast seven votes for benign and three for incident. Suppose additive perturbations are `−1` and `+2`. The noisy counts become six and five, so the released label is benign. The same original counts with perturbations `−3` and `+2` would release incident instead. These chosen numbers illustrate noisy selection; they do not define a secure noise scale or establish a privacy budget.
 
-The privacy claim requires a neighboring-dataset definition, a calibrated mechanism, and accounting for queries to the teachers. The partitioning must ensure that a protected unit influences only the permitted number of teachers. A record-level analysis does not automatically protect a person whose records occur throughout the partitions. [Papernot and colleagues](https://arxiv.org/abs/1610.05755)
+State the privacy unit, contribution bound, noise mechanism, and query accounting. Disjoint record partitions may still contain the same person's records, requiring a different contribution analysis. [Papernot and colleagues](https://arxiv.org/abs/1610.05755)
 
 ## Plan a security application
 
-A proposed study could train an inexpensive student to prioritize events using an ensemble of internal detectors. Specify the student's authorized transfer inputs and private release interface. The original student procedure uses public or nonsensitive transfer inputs, with access to protected teacher records limited to the accounted noisy-label interface. Sensitive transfer examples need their own privacy analysis. Count teacher queries and preserve the accounting configuration with the model version. [Papernot and colleagues](https://arxiv.org/abs/1610.05755)
+A proposed study could train an inexpensive student to prioritize events using an ensemble of internal detectors. Specify the student's authorized transfer inputs and private release interface. Count teacher queries and preserve the accounting configuration with the model version.
+
+Original PATE uses nonsensitive transfer inputs. Sensitive inputs supplied directly to the student need their own privacy analysis. [Papernot and colleagues](https://arxiv.org/abs/1610.05755)
 
 Compare the student with an independently trained model of the same size under the same test population and analyst budget. Report inference cost, incident detection, calibration, and uncertainty. Avoid treating agreement with the teacher as a substitute for correctness: a student can inherit a teacher's systematic errors.
 
