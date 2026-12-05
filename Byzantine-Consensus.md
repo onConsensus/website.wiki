@@ -46,6 +46,12 @@ For any deployment, ask how validators join, which operator controls each key, h
 
 Use [Experiments and evaluation](https://github.com/onConsensus/website/wiki/Experiments-and-Evaluation) to test equivocation, leader replacement, delayed messages, and recovery. A successful ordinary run exercises only a small part of the protocol.
 
+## Trace the evidence at one participant
+
+Follow a loading-bay reservation through four authenticated replicas in [Practical Byzantine Fault Tolerance (PBFT)](https://github.com/onConsensus/website/wiki/Practical-Byzantine-Fault-Tolerance). Mark the step at which a backup may execute and the step at which the client may accept its reply. A prepare and an execution reply contain different information even when they came from the same replica.
+
+For protocols that use randomness, start with [Ben-Or’s randomized consensus](https://github.com/onConsensus/website/wiki/Randomized-Consensus-with-Private-Coins). The worked trace uses the original crash-fault model, and the guide identifies the separate bound for Ben-Or’s Byzantine construction. Then read [Common coins and randomness beacons](https://github.com/onConsensus/website/wiki/Common-Coins-and-Randomness-Beacons) alongside [HoneyBadgerBFT](https://github.com/onConsensus/website/wiki/Asynchronous-Consensus-and-HoneyBadgerBFT). Ask exactly when the random value must become available relative to the protocol’s messages.
+
 ## Check your understanding
 
 1. **Does a valid signature prove a message is true?** No. It authenticates a signer under the signature scheme's assumptions.
