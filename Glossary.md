@@ -130,6 +130,23 @@ Read [Cryptography and zero knowledge](https://github.com/onConsensus/website/wi
 | **Cross-shard atomic commitment** | A protocol establishing one commit-or-abort outcome across all required transaction participants under its failure assumptions. | [Guide](https://github.com/onConsensus/website/wiki/Atomic-Cross-Shard-Transactions) |
 | **Deterministic replay** | Rebuilding state from a defined initial state, ordered events, and fixed interpretation without silently substituting new external inputs. | [Guide](https://github.com/onConsensus/website/wiki/Deterministic-Replay-and-Event-Sourcing) |
 
+## Secure interfaces, coordination, and learning methods
+
+| Term | Meaning in this wiki | Worked example and sources |
+| --- | --- | --- |
+| **Authenticated encryption with associated data** | Encryption that protects message confidentiality and detects changes to the message and explicitly supplied context under a shared key. | [Guide](https://github.com/onConsensus/website/wiki/Authenticated-Encryption-and-Nonce-Management) |
+| **Augmented PAKE** | A password-authenticated key-exchange design in which a service stores a password-derived record and the security model addresses compromise of that record. | [Guide](https://github.com/onConsensus/website/wiki/Password-Authenticated-Key-Exchange-and-OPAQUE) |
+| **Blind signature** | A signature obtained through an issuance protocol that hides the client's final message from the signer under its blindness definition. | [Guide](https://github.com/onConsensus/website/wiki/Blind-Signatures-and-Privacy-Pass) |
+| **Reliable broadcast** | Delivery of one sender's contribution with validity, agreement, and conditional totality under a stated fault model; separate instances need not share an order. | [Guide](https://github.com/onConsensus/website/wiki/Reliable-Broadcast-and-Byzantine-Dissemination) |
+| **Wait-for graph** | A representation of blocked processes and their dependencies, interpreted with the actual AND, OR, or mixed waiting conditions. | [Guide](https://github.com/onConsensus/website/wiki/Distributed-Deadlocks-and-Wait-For-Graphs) |
+| **Escrow rights** | Allocated authority to perform bounded numeric updates locally while preserving the global constraint under the allocation and ownership rules. | [Guide](https://github.com/onConsensus/website/wiki/Escrow-Transactions-and-Bounded-Counters) |
+| **Neighborhood aggregation** | Combining representations from a graph node's selected neighbors to form information used in its next representation update. | [Guide](https://github.com/onConsensus/website/wiki/Graph-Neural-Networks-for-Security-Analysis) |
+| **Contrastive objective** | A learning objective that distinguishes declared positive relationships from sampled alternatives; its labels describe that training task. | [Guide](https://github.com/onConsensus/website/wiki/Contrastive-Learning-for-Security-Telemetry) |
+| **Private teacher ensemble** | Teachers whose private-data influence reaches a student through a specified, accounted release mechanism rather than unrestricted access to their records. | [Guide](https://github.com/onConsensus/website/wiki/Knowledge-Distillation-and-Private-Teacher-Ensembles) |
+| **Causal estimand** | The precise intervention comparison and population quantity that a causal study aims to estimate. | [Guide](https://github.com/onConsensus/website/wiki/Causal-Inference-for-Security-Experiments) |
+| **Sequential error control** | An error guarantee that covers the analysis times and stopping behavior permitted by a specified statistical procedure. | [Guide](https://github.com/onConsensus/website/wiki/Sequential-Testing-and-Alert-Evaluation) |
+| **Acquisition policy** | The rule selecting which eligible examples receive labels for learning, distinct from the sampling policy used to audit performance. | [Guide](https://github.com/onConsensus/website/wiki/Active-Learning-and-Human-Review) |
+
 ## Terms that should trigger a follow-up question
 
 When someone says **“secure,”** ask against which adversary. For **“decentralized,”** ask about voting power, operators, clients, infrastructure, and upgrade control separately. For **“fast,”** ask what workload and which completion boundary were measured. For **“trustless,”** ask what assumptions remain. These questions turn broad labels into claims that can be evaluated.
