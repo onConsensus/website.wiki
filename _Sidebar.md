@@ -33,7 +33,27 @@
 - [Leaderless consensus and EPaxos](https://github.com/onConsensus/website/wiki/Leaderless-Consensus-and-EPaxos)
 - [Federated Byzantine agreement](https://github.com/onConsensus/website/wiki/Federated-Byzantine-Agreement)
 - [Verifiable randomness and leader selection](https://github.com/onConsensus/website/wiki/Verifiable-Randomness-and-Leader-Selection)
+- [Flexible Paxos](https://github.com/onConsensus/website/wiki/Flexible-Paxos)
+- [HotStuff and quorum certificates](https://github.com/onConsensus/website/wiki/HotStuff-and-Quorum-Certificates)
+- [Avalanche and repeated sampling](https://github.com/onConsensus/website/wiki/Avalanche-and-Repeated-Sampling)
+- [Asynchronous consensus and HoneyBadgerBFT](https://github.com/onConsensus/website/wiki/Asynchronous-Consensus-and-HoneyBadgerBFT)
 - [Protocol comparison](https://github.com/onConsensus/website/wiki/Protocol-Comparison)
+
+### Cryptographic proofs and signatures
+
+- [Distributed key generation](https://github.com/onConsensus/website/wiki/Distributed-Key-Generation)
+- [Threshold signatures and FROST](https://github.com/onConsensus/website/wiki/Threshold-Signatures-and-FROST)
+- [Merkle trees and transparency logs](https://github.com/onConsensus/website/wiki/Merkle-Trees-and-Transparency-Logs)
+- [Polynomial commitments and KZG](https://github.com/onConsensus/website/wiki/Polynomial-Commitments-and-KZG)
+- [SNARKs and STARKs](https://github.com/onConsensus/website/wiki/SNARKs-and-STARKs)
+- [Post-quantum digital signatures](https://github.com/onConsensus/website/wiki/Digital-Signatures-for-Quantum-Resistance)
+
+### Network and membership
+
+- [Gossip and epidemic dissemination](https://github.com/onConsensus/website/wiki/Gossip-and-Epidemic-Dissemination)
+- [Erasure coding and data availability sampling](https://github.com/onConsensus/website/wiki/Erasure-Coding-and-Data-Availability-Sampling)
+- [Light clients and verification](https://github.com/onConsensus/website/wiki/Light-Clients-and-Verification)
+- [Reconfiguration and joint consensus](https://github.com/onConsensus/website/wiki/Reconfiguration-and-Joint-Consensus)
 
 ### Engineering and security
 
