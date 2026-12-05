@@ -20,6 +20,10 @@
 - [Leases and fencing tokens](https://github.com/onConsensus/website/wiki/Leases-and-Fencing-Tokens)
 - [Atomic broadcast and group communication](https://github.com/onConsensus/website/wiki/Atomic-Broadcast-and-Group-Communication)
 
+- [Atomic registers and ABD](https://github.com/onConsensus/website/wiki/Atomic-Registers-and-ABD)
+- [Causal consistency and session guarantees](https://github.com/onConsensus/website/wiki/Causal-Consistency-and-Session-Guarantees)
+- [Deterministic transaction ordering](https://github.com/onConsensus/website/wiki/Deterministic-Transaction-Ordering)
+
 ### Protocols
 
 - [Paxos](https://github.com/onConsensus/website/wiki/Paxos)
@@ -37,6 +41,10 @@
 - [HotStuff and quorum certificates](https://github.com/onConsensus/website/wiki/HotStuff-and-Quorum-Certificates)
 - [Avalanche and repeated sampling](https://github.com/onConsensus/website/wiki/Avalanche-and-Repeated-Sampling)
 - [Asynchronous consensus and HoneyBadgerBFT](https://github.com/onConsensus/website/wiki/Asynchronous-Consensus-and-HoneyBadgerBFT)
+- [Fast Paxos](https://github.com/onConsensus/website/wiki/Fast-Paxos)
+- [Practical Byzantine Fault Tolerance (PBFT)](https://github.com/onConsensus/website/wiki/Practical-Byzantine-Fault-Tolerance)
+- [Ben-Or’s randomized consensus](https://github.com/onConsensus/website/wiki/Randomized-Consensus-with-Private-Coins)
+- [Common coins and randomness beacons](https://github.com/onConsensus/website/wiki/Common-Coins-and-Randomness-Beacons)
 - [Protocol comparison](https://github.com/onConsensus/website/wiki/Protocol-Comparison)
 
 ### Cryptographic proofs and signatures
@@ -54,6 +62,12 @@
 - [Erasure coding and data availability sampling](https://github.com/onConsensus/website/wiki/Erasure-Coding-and-Data-Availability-Sampling)
 - [Light clients and verification](https://github.com/onConsensus/website/wiki/Light-Clients-and-Verification)
 - [Reconfiguration and joint consensus](https://github.com/onConsensus/website/wiki/Reconfiguration-and-Joint-Consensus)
+
+### Private computation
+
+- [Secure multiparty computation](https://github.com/onConsensus/website/wiki/Secure-Multiparty-Computation)
+- [Homomorphic encryption](https://github.com/onConsensus/website/wiki/Homomorphic-Encryption)
+- [Private set intersection](https://github.com/onConsensus/website/wiki/Private-Set-Intersection)
 
 ### Engineering and security
 
