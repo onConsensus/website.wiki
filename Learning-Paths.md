@@ -1,6 +1,6 @@
 **Pick a question, follow a short sequence, and test your understanding before moving on.**
 
-These **28 study routes** are a suggested curriculum for the wiki. Reading times are planning estimates; working through papers or exercises will take longer. No prior cryptocurrency knowledge is required for the beginner route.
+These **30 study routes** are a suggested curriculum for the wiki. Reading times are planning estimates; working through papers or exercises will take longer. No prior cryptocurrency knowledge is required for the beginner route.
 
 ## Route 1 — First principles
 
@@ -304,6 +304,24 @@ Connect model research, deployment authority, and evaluation of the decision pro
 4. Use [Causal inference for security experiments](https://github.com/onConsensus/website/wiki/Causal-Inference-for-Security-Experiments) when evaluating a process intervention. Specify the proposed outcome, comparison, and alternative explanations before interpreting a before-and-after change.
 
 **Checkpoint.** Prepare a model-approval record and a governance evaluation plan. Include failure conditions, review triggers, unresolved evidence, and a route for affected participants to challenge either the data or the decision.
+
+## Route 29 — Choosing proposals, committees, and projects
+
+1. Construct the three pairwise comparisons from eleven rankings, then trace the path that resolves the majority cycle. [Ranked ballots and Condorcet cycles](https://github.com/onConsensus/website/wiki/Ranked-Ballots-and-Condorcet-Cycles)
+2. Run the seven-voter experiment. Trace a profile with two possible instant-runoff winners by hand, and explain the denominator used for the reported percentage. [Voting rule experiment lab](https://github.com/onConsensus/website/wiki/Voting-Rule-Experiment-Lab)
+3. Compare approval totals with the scores of all two-seat committees. Identify the effect of electing a second approved representative for the same voter. [Approval voting and proportional committees](https://github.com/onConsensus/website/wiki/Approval-Voting-and-Proportional-Committees)
+4. Reconstruct a panel lottery from invitation through to selection. Calculate each volunteer’s chance within their region, then identify what you would need to estimate each resident’s chance before invitations go out. [Sortition and citizens’ assemblies](https://github.com/onConsensus/website/wiki/Sortition-and-Citizens-Assemblies)
+5. Reconcile the virtual balances of six voters after each funded project. Explain why the basic rule can stop while the treasury still has enough total funds for another project. [Participatory budgeting and Equal Shares](https://github.com/onConsensus/website/wiki/Participatory-Budgeting-and-Equal-Shares)
+
+**Checkpoint.** A cooperative wants a review panel, one software upgrade, and a portfolio of grants. Specify a decision rule for each output. Record the admission rule, available ballot information, tie or vacancy procedure, and the evidence another person needs to reproduce the outcome.
+
+## Route 30 — Eligibility, ballot secrecy, and audit evidence
+
+1. Trace two proposals that use the same frozen electorate. Identify the accepted roster, the scope of a nullifier, and the rule used when a member retries a submission. [Anonymous membership and scoped nullifiers](https://github.com/onConsensus/website/wiki/Anonymous-Membership-and-Scoped-Nullifiers)
+2. Follow a challenged ballot and the voter’s fresh cast ballot. Identify the records that support intent, inclusion, and the public tally. [End-to-end verifiable voting](https://github.com/onConsensus/website/wiki/End-to-End-Verifiable-Voting)
+3. Calculate the probability of five A ballots under a true tie. Change the stopping rule to four and determine whether the proposed risk limit still holds. [Risk-limiting audits](https://github.com/onConsensus/website/wiki/Risk-Limiting-Audits)
+
+**Checkpoint.** Describe the evidence needed for three distinct complaints. A member was excluded from the roster, a confirmation code is missing, or an electronic tally disagrees with voter-verifiable paper records. Say who can examine each complaint while protecting members’ secret choices.
 
 ## A reusable study method
 
