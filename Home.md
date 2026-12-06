@@ -6,7 +6,7 @@ Welcome to the onConsensus learning wiki. It brings together explanations, worke
 
 ## Governance, institutions, and accountability
 
-Twelve guides develop the community decisions around protocols, shared resources, and AI services. They include original worked examples, solved exercises, and primary sources. Begin with [Governance and upgrades](https://github.com/onConsensus/website/wiki/Governance-and-Upgrades) for the relationship between social authority and protocol agreement. The examples are teaching designs, not adopted onConsensus policies.
+The first twelve guides cover community decisions about protocols, shared resources, and AI services. They include original worked examples, solved exercises, and primary sources. Begin with [Governance and upgrades](https://github.com/onConsensus/website/wiki/Governance-and-Upgrades) for the relationship between social authority and protocol agreement. The examples are teaching designs, not adopted onConsensus policies.
 
 | Question | Read |
 | --- | --- |
@@ -16,6 +16,18 @@ Twelve guides develop the community decisions around protocols, shared resources
 | Which powers delay, execute, or suspend a change? | [Timelocks and governance execution](https://github.com/onConsensus/website/wiki/Timelocks-and-Governance-Execution) · [Emergency powers and recovery](https://github.com/onConsensus/website/wiki/Emergency-Powers-and-Recovery) |
 | How can authority be captured, and what options exist when participants disagree? | [Governance attacks and capture resistance](https://github.com/onConsensus/website/wiki/Governance-Attacks-and-Capture-Resistance) · [Forks, exit, and dispute resolution](https://github.com/onConsensus/website/wiki/Forks-Exit-and-Dispute-Resolution) |
 | Who approves an AI service, and how should governance outcomes be evaluated? | [AI governance and model approval](https://github.com/onConsensus/website/wiki/AI-Governance-and-Model-Approval) · [Measuring governance health](https://github.com/onConsensus/website/wiki/Measuring-Governance-Health) |
+
+### Voting methods, representation, and audits
+
+Explore eight additional guides through their worked questions. The Python lab includes the full program and results for seven voters choosing among three proposals.
+
+| Question | Worked guide |
+| --- | --- |
+| How do rankings, cycles, and tie decisions change a single winner? | [Ranked ballots and Condorcet cycles](https://github.com/onConsensus/website/wiki/Ranked-Ballots-and-Condorcet-Cycles) · [Voting rule experiment lab](https://github.com/onConsensus/website/wiki/Voting-Rule-Experiment-Lab) |
+| How can a group elect a committee or draw a representative panel? | [Approval voting and proportional committees](https://github.com/onConsensus/website/wiki/Approval-Voting-and-Proportional-Committees) · [Sortition and citizens’ assemblies](https://github.com/onConsensus/website/wiki/Sortition-and-Citizens-Assemblies) |
+| Which group of projects can voters fund from a common budget? | [Participatory budgeting and Equal Shares](https://github.com/onConsensus/website/wiki/Participatory-Budgeting-and-Equal-Shares) |
+| How can members prove eligibility and check a secret ballot? | [Anonymous membership and scoped nullifiers](https://github.com/onConsensus/website/wiki/Anonymous-Membership-and-Scoped-Nullifiers) · [End-to-end verifiable voting](https://github.com/onConsensus/website/wiki/End-to-End-Verifiable-Voting) |
+| When can a random sample of paper ballots confirm a reported winner? | [Risk-limiting audits](https://github.com/onConsensus/website/wiki/Risk-Limiting-Audits) |
 
 ## Secure protocols and research methods
 
@@ -44,7 +56,7 @@ These twelve guides extend the research material with worked calculations and so
 
 ## AI research and cybersecurity
 
-The wiki contains **115 learning and project pages**. Start with the [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab) to make a model-release decision from a signed evaluation, a registry record, and a fixed analyst budget. The lab includes a runnable Python comparison with expected results.
+The wiki contains **123 learning and project pages**. Start with the [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab) to make a model-release decision from a signed evaluation, a registry record, and a fixed analyst budget. The lab includes a runnable Python comparison with expected results.
 
 | Question | Read |
 | --- | --- |
