@@ -164,6 +164,19 @@ Read [Cryptography and zero knowledge](https://github.com/onConsensus/website/wi
 | **Model approval scope** | The specific artifact bundle, application behavior, population, and conditions covered by a deployment decision. | [Guide](https://github.com/onConsensus/website/wiki/AI-Governance-and-Model-Approval) |
 | **Effective number of voting shares** | The reciprocal of a squared-share concentration sum for a declared distribution; it is not a count of independent people or a safety threshold. | [Guide](https://github.com/onConsensus/website/wiki/Measuring-Governance-Health) |
 
+## Voting methods and election evidence
+
+| Term | Meaning in this wiki | Guide |
+| --- | --- | --- |
+| **Condorcet winner** | An option that defeats every other option in a direct pairwise vote. | [Ranked ballots and Condorcet cycles](https://github.com/onConsensus/website/wiki/Ranked-Ballots-and-Condorcet-Cycles) |
+| **Proportional approval voting** | A rule selecting the fixed-size committee with the largest total harmonic score across approval ballots. | [Approval voting and proportional committees](https://github.com/onConsensus/website/wiki/Approval-Voting-and-Proportional-Committees) |
+| **Sortition** | Selection by lot from a defined pool, sometimes subject to composition requirements. | [Sortition and citizens’ assemblies](https://github.com/onConsensus/website/wiki/Sortition-and-Citizens-Assemblies) |
+| **Method of Equal Shares** | A budgeting rule that assigns voters equal initial balances and charges supporters of each selected project according to its cost, their balances, and the declared utility model. | [Participatory budgeting and Equal Shares](https://github.com/onConsensus/website/wiki/Participatory-Budgeting-and-Equal-Shares) |
+| **Recorded as cast** | A voter can check that the published election record includes their cast ballot in the proper state. | [End-to-end verifiable voting](https://github.com/onConsensus/website/wiki/End-to-End-Verifiable-Voting) |
+| **Risk limit** | An upper bound on the probability that the audit leaves a wrong reported outcome standing, given a trustworthy ballot record and the specified audit procedure. | [Risk-limiting audits](https://github.com/onConsensus/website/wiki/Risk-Limiting-Audits) |
+| **Scoped nullifier** | A public value derived from a credential secret and a scope that lets a verifier recognize repeated use within that scope. | [Anonymous membership and scoped nullifiers](https://github.com/onConsensus/website/wiki/Anonymous-Membership-and-Scoped-Nullifiers) |
+| **Possible winner under tiebreaking** | A candidate who can win under at least one sequence of tie resolutions permitted by the counting rule. | [Voting rule experiment lab](https://github.com/onConsensus/website/wiki/Voting-Rule-Experiment-Lab) |
+
 ## Terms that should trigger a follow-up question
 
 When someone says **“secure,”** ask against which adversary. For **“decentralized,”** ask about voting power, operators, clients, infrastructure, and upgrade control separately. For **“fast,”** ask what workload and which completion boundary were measured. For **“trustless,”** ask what assumptions remain. These questions turn broad labels into claims that can be evaluated.
