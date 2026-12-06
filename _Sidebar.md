@@ -20,6 +20,17 @@
 - [AI governance and model approval](https://github.com/onConsensus/website/wiki/AI-Governance-and-Model-Approval)
 - [Measuring governance health](https://github.com/onConsensus/website/wiki/Measuring-Governance-Health)
 
+### Voting methods and ballot evidence
+
+- [Ranked ballots and Condorcet cycles](https://github.com/onConsensus/website/wiki/Ranked-Ballots-and-Condorcet-Cycles)
+- [Approval voting and proportional committees](https://github.com/onConsensus/website/wiki/Approval-Voting-and-Proportional-Committees)
+- [Sortition and citizens’ assemblies](https://github.com/onConsensus/website/wiki/Sortition-and-Citizens-Assemblies)
+- [Participatory budgeting and Equal Shares](https://github.com/onConsensus/website/wiki/Participatory-Budgeting-and-Equal-Shares)
+- [End-to-end verifiable voting](https://github.com/onConsensus/website/wiki/End-to-End-Verifiable-Voting)
+- [Risk-limiting audits](https://github.com/onConsensus/website/wiki/Risk-Limiting-Audits)
+- [Anonymous membership and scoped nullifiers](https://github.com/onConsensus/website/wiki/Anonymous-Membership-and-Scoped-Nullifiers)
+- [Voting rule experiment lab](https://github.com/onConsensus/website/wiki/Voting-Rule-Experiment-Lab)
+
 ### AI research, learning, and privacy
 
 - [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab)
