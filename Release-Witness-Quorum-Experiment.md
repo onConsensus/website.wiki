@@ -4,7 +4,7 @@ A release board must decide how many witnesses should sign before operators acce
 
 Four organizations, A, B, C and D, witness a release. A controls keys A1, A2 and A3. The others control B1, C1 and D1 respectively. **Rule 1** accepts any four of the six keys. **Rule 2** designates A1, B1, C1 and D1 as voting keys and accepts any three. Both use the same four organizations.
 
-A signature covers a fixed slot (project, release channel and sequence number) and the digest of the release manifest. An honest key signs at most one digest per slot and remembers that decision across restarts. When an organization is faulty, all of its keys may sign two incompatible statements. For the separate outage test, all of its keys withhold signatures. Assume a fixed roster, authenticated signatures, and reachable, willing signers outside the unavailable set.
+A signature covers a fixed slot (project, release channel and sequence number) and the digest of the release manifest. An honest key signs at most one digest per slot and remembers that decision across restarts. Each key keeps its own record. Even at the same honest organization, two keys may see different proposals and sign once each. A shared organization-wide signing record would change this model. When an organization is faulty, all of its keys may sign two incompatible statements. For the separate outage test, all of its keys withhold signatures. Assume a fixed roster, authenticated signatures, and reachable, willing signers outside the unavailable set.
 
 ## Follow one organization through both tests
 
