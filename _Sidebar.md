@@ -152,6 +152,16 @@
 - [Oblivious transfer and garbled circuits](https://github.com/onConsensus/website/wiki/Oblivious-Transfer-and-Garbled-Circuits)
 - [Private information retrieval](https://github.com/onConsensus/website/wiki/Private-Information-Retrieval)
 
+### Release verification
+
+- [Secure software updates with TUF](https://github.com/onConsensus/website/wiki/Secure-Software-Updates-with-TUF)
+- [Build authorization with in-toto](https://github.com/onConsensus/website/wiki/Build-Authorization-with-in-toto)
+- [Reproducible builds and independent rebuilders](https://github.com/onConsensus/website/wiki/Reproducible-Builds-and-Independent-Rebuilders)
+- [Content-addressed model bundles](https://github.com/onConsensus/website/wiki/Content-Addressed-Model-Bundles)
+- [Key transparency and CONIKS](https://github.com/onConsensus/website/wiki/Key-Transparency-and-CONIKS)
+- [Witness cosigning and collective authority](https://github.com/onConsensus/website/wiki/Witness-Cosigning-and-Collective-Authority)
+- [Release witness quorum experiment](https://github.com/onConsensus/website/wiki/Release-Witness-Quorum-Experiment)
+
 ### Engineering and security
 
 - [Replication in practice](https://github.com/onConsensus/website/wiki/State-Machine-Replication-in-Practice)
