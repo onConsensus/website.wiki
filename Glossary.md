@@ -177,6 +177,18 @@ Read [Cryptography and zero knowledge](https://github.com/onConsensus/website/wi
 | **Scoped nullifier** | A public value derived from a credential secret and a scope that lets a verifier recognize repeated use within that scope. | [Anonymous membership and scoped nullifiers](https://github.com/onConsensus/website/wiki/Anonymous-Membership-and-Scoped-Nullifiers) |
 | **Possible winner under tiebreaking** | A candidate who can win under at least one sequence of tie resolutions permitted by the counting rule. | [Voting rule experiment lab](https://github.com/onConsensus/website/wiki/Voting-Rule-Experiment-Lab) |
 
+## Release verification and witness policies
+
+| Term | Meaning | Guide |
+| --- | --- | --- |
+| Trusted root metadata | The updater's starting record of accepted public keys, roles, and signature thresholds. | [Secure software updates with TUF](https://github.com/onConsensus/website/wiki/Secure-Software-Updates-with-TUF) |
+| in-toto layout | A project owner's signed description of the authorized steps, participants, and rules for how artifacts pass between steps. | [Build authorization with in-toto](https://github.com/onConsensus/website/wiki/Build-Authorization-with-in-toto) |
+| Independent rebuilder | A separately administered party that builds from specified inputs and compares the result with the distributed artifact. | [Reproducible builds and independent rebuilders](https://github.com/onConsensus/website/wiki/Reproducible-Builds-and-Independent-Rebuilders) |
+| Content descriptor | A reference that identifies the bytes of a component using a digest, size, and media type. | [Content-addressed model bundles](https://github.com/onConsensus/website/wiki/Content-Addressed-Model-Bundles) |
+| Key transparency | A way to check a provider’s published account-to-key bindings and scrutinize their changes over time. | [Key transparency and CONIKS](https://github.com/onConsensus/website/wiki/Key-Transparency-and-CONIKS) |
+| Witness checkpoint | A checkpoint a witness has authenticated and retained so it can check whether a later checkpoint extends that history. | [Witness cosigning and collective authority](https://github.com/onConsensus/website/wiki/Witness-Cosigning-and-Collective-Authority) |
+| Failure domain | A set of keys or services that can fail together, for example because one organization controls their recovery. | [Release witness quorum experiment](https://github.com/onConsensus/website/wiki/Release-Witness-Quorum-Experiment) |
+
 ## Terms that should trigger a follow-up question
 
 When someone says **“secure,”** ask against which adversary. For **“decentralized,”** ask about voting power, operators, clients, infrastructure, and upgrade control separately. For **“fast,”** ask what workload and which completion boundary were measured. For **“trustless,”** ask what assumptions remain. These questions turn broad labels into claims that can be evaluated.
