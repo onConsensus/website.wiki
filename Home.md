@@ -4,6 +4,15 @@ Welcome to the onConsensus learning wiki. It brings together explanations, worke
 
 **Start here:** [Learning paths](https://github.com/onConsensus/website/wiki/Learning-Paths) · [Consensus fundamentals](https://github.com/onConsensus/website/wiki/Consensus-Fundamentals) · [Glossary](https://github.com/onConsensus/website/wiki/Glossary)
 
+## Verifying releases and their witnesses
+
+| Start with a question | Follow the evidence |
+| --- | --- |
+| Which release can a returning validator install, and how can it trace that file back to reviewed source? | [Secure software updates with TUF](https://github.com/onConsensus/website/wiki/Secure-Software-Updates-with-TUF) · [Build authorization with in-toto](https://github.com/onConsensus/website/wiki/Build-Authorization-with-in-toto) · [Reproducible builds and independent rebuilders](https://github.com/onConsensus/website/wiki/Reproducible-Builds-and-Independent-Rebuilders) |
+| What exactly did a vote approve when the model consists of weights, a tokenizer, labels, and a runtime? | [Content-addressed model bundles](https://github.com/onConsensus/website/wiki/Content-Addressed-Model-Bundles) |
+| Can two clients be shown different keys or release histories? | [Key transparency and CONIKS](https://github.com/onConsensus/website/wiki/Key-Transparency-and-CONIKS) · [Witness cosigning and collective authority](https://github.com/onConsensus/website/wiki/Witness-Cosigning-and-Collective-Authority) |
+| What changes when one organization controls three witness keys? | Run the [Release witness quorum experiment](https://github.com/onConsensus/website/wiki/Release-Witness-Quorum-Experiment) in Python and compare both signing rules. |
+
 ## Governance, institutions, and accountability
 
 The first twelve guides cover community decisions about protocols, shared resources, and AI services. They include original worked examples, solved exercises, and primary sources. Begin with [Governance and upgrades](https://github.com/onConsensus/website/wiki/Governance-and-Upgrades) for the relationship between social authority and protocol agreement. The examples are teaching designs, not adopted onConsensus policies.
@@ -56,7 +65,7 @@ These twelve guides extend the research material with worked calculations and so
 
 ## AI research and cybersecurity
 
-The wiki contains **123 learning and project pages**. Start with the [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab) to make a model-release decision from a signed evaluation, a registry record, and a fixed analyst budget. The lab includes a runnable Python comparison with expected results.
+The wiki contains **130 learning and project pages**. Start with the [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab) to make a model-release decision from a signed evaluation, a registry record, and a fixed analyst budget. The lab includes a runnable Python comparison with expected results.
 
 | Question | Read |
 | --- | --- |
@@ -169,5 +178,5 @@ The wiki complements [onconsensus.com](https://onconsensus.com/), an editorial p
 
 Read the assumptions before comparing protocols. Follow citations when a guarantee matters. Treat worked examples as teaching examples and proposed experiments as plans, unless a page supplies an actual result and its reproducible artifacts.
 
-This wiki was created with AI assistance at the project owner's request on **3 December 2026** and expanded on **4–6 December 2026**. It is educational documentation without a named human article byline; human editorial sign-off is not asserted. Corrections and improvements are welcome through [repository issues](https://github.com/onConsensus/website/issues). See [Contributing](https://github.com/onConsensus/website/wiki/Contributing) for the distinction between wiki updates and publication articles.
+This wiki was created with AI assistance at the project owner's request on **3 December 2026** and expanded on **4–7 December 2026**. It is educational documentation without a named human article byline; human editorial sign-off is not asserted. Corrections and improvements are welcome through [repository issues](https://github.com/onConsensus/website/issues). See [Contributing](https://github.com/onConsensus/website/wiki/Contributing) for the distinction between wiki updates and publication articles.
 
