@@ -1,6 +1,6 @@
 **Pick a question, follow a short sequence, and test your understanding before moving on.**
 
-These **30 study routes** are a suggested curriculum for the wiki. Reading times are planning estimates; working through papers or exercises will take longer. No prior cryptocurrency knowledge is required for the beginner route.
+These **32 study routes** are a suggested curriculum for the wiki. Reading times are planning estimates; working through papers or exercises will take longer. No prior cryptocurrency knowledge is required for the beginner route.
 
 ## Route 1 — First principles
 
@@ -322,6 +322,31 @@ Connect model research, deployment authority, and evaluation of the decision pro
 3. Calculate the probability of five A ballots under a true tie. Change the stopping rule to four and determine whether the proposed risk limit still holds. [Risk-limiting audits](https://github.com/onConsensus/website/wiki/Risk-Limiting-Audits)
 
 **Checkpoint.** Describe the evidence needed for three distinct complaints. A member was excluded from the roster, a confirmation code is missing, or an electronic tally disagrees with voter-verifiable paper records. Say who can examine each complaint while protecting members’ secret choices.
+
+## Route 31 — Trace an approved release to the downloaded bytes
+
+For release engineers, validator operators, and model reviewers. Allow two study sessions, including the exercises.
+
+| Step | Read | Practice |
+| --- | --- | --- |
+| 1 | [Secure software updates with TUF](https://github.com/onConsensus/website/wiki/Secure-Software-Updates-with-TUF) | Decide whether a returning client may use an authentic but expired timestamp. |
+| 2 | [Build authorization with in-toto](https://github.com/onConsensus/website/wiki/Build-Authorization-with-in-toto) | Follow a source digest from reviewers to the builder and an archive digest to the local verifier. |
+| 3 | [Reproducible builds and independent rebuilders](https://github.com/onConsensus/website/wiki/Reproducible-Builds-and-Independent-Rebuilders) | Decide which reports establish that two organizations independently rebuilt the distributed archive. |
+| 4 | [Content-addressed model bundles](https://github.com/onConsensus/website/wiki/Content-Addressed-Model-Bundles) | Identify the evidence needed to approve a new label map when the weights stay fixed. |
+
+**Apply it.** Write a release record in which the names of the reviewer, builder, artifact, and evaluation are all unambiguous. Explain which record would have to change if the model's tokenizer were replaced between approval and deployment.
+
+## Route 32 — Compare witnesses and the organizations that control them
+
+For readers studying cryptography, distributed systems, or governance. Allow one reading session and one short Python experiment.
+
+| Step | Read | Practice |
+| --- | --- | --- |
+| 1 | [Key transparency and CONIKS](https://github.com/onConsensus/website/wiki/Key-Transparency-and-CONIKS) | Distinguish evidence of conflicting directory roots from evidence about a user's key recovery. |
+| 2 | [Witness cosigning and collective authority](https://github.com/onConsensus/website/wiki/Witness-Cosigning-and-Collective-Authority) | Find the common witnesses in two certificates and state what an honest witness remembers. |
+| 3 | [Release witness quorum experiment](https://github.com/onConsensus/website/wiki/Release-Witness-Quorum-Experiment) | Reproduce the counts for every single-organization failure and explain the result for the largest operator. |
+
+**Apply it.** Sketch a four-organization roster for a release board. For each key, name its operator and its recovery authority. Work out which organizations must cooperate to make a release possible during an outage.
 
 ## A reusable study method
 
