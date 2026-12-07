@@ -25,4 +25,8 @@ A signed report says “catalog-v3 scored 94%.” The project has reused that na
 
 **Answer.** The signature can authenticate the report’s text while leaving the tested artifact ambiguous. A signed evaluation record that identifies the actual bundle and links it to the report would resolve the ambiguity. If the project cannot recover that evidence, an evaluation of the identified candidate can establish a new result.
 
+## Verify the release a node receives
+
+A release reviewer can trace three distinct records. Use [Build authorization with in-toto](https://github.com/onConsensus/website/wiki/Build-Authorization-with-in-toto) to follow a signed handoff from source to archive. Use [Reproducible builds and independent rebuilders](https://github.com/onConsensus/website/wiki/Reproducible-Builds-and-Independent-Rebuilders) to decide whether another organization actually rebuilt that archive. For a model with external weights, a tokenizer, and a label map, use [Content-addressed model bundles](https://github.com/onConsensus/website/wiki/Content-Addressed-Model-Bundles) to check that every file the node will load belongs to the approved manifest.
+
 Related reading · [Merkle trees and transparency logs](https://github.com/onConsensus/website/wiki/Merkle-Trees-and-Transparency-Logs) · [Threshold signatures and FROST](https://github.com/onConsensus/website/wiki/Threshold-Signatures-and-FROST) · [AI security research lab](https://github.com/onConsensus/website/wiki/AI-Security-Research-Lab)
